@@ -8,7 +8,7 @@
 | 序号 | 软件名 | 版本 | 更新时间 | 下载链接 |
 | --- | --- | --- | --- | --- |
 | 1 | Breezy Weather | v6.2.2 | 2026-08-23T08:24:42Z | [breezy-weather-arm64-v8a-v6.2.2_standard.apk](https://github.com/breezy-weather/breezy-weather/releases/download/v6.2.2/breezy-weather-arm64-v8a-v6.2.2_standard.apk) |
-| 2 | FlClash | v0.9.5 | 2026-11-26T08:31:49Z | [FlClash-0.9.5-android-arm64.apk](https://github.com/chen08209/FlClash/releases/download/v0.9.5/FlClash-0.9.5-android-arm64.apk) |
+| 2 | FlClash | v0.9.5 | 2026-11-26T08:31:49Z | [FlClash-0.9.5-android-arm64.apk](https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-android-arm64.apk) |
 | 3 | 阅读 | 3.25 | 2024-08-16T04:49:21Z | [legado_app_3.25.apk](https://github.com/gedoor/legado/releases/download/3.25/legado_app_3.25.apk) |
 | 4 | StreamMusic | v1.3.9 | 2025-07-11T03:41:37Z | [musiver_1.3.9_arm64-v8a.apk](https://github.com/gitbobobo/StreamMusic/releases/download/v1.3.9/musiver_1.3.9_arm64-v8a.apk) |
 | 5 | LocalSend | v1.19.0 | 2026-11-24T15:18:46Z | [LocalSend-1.19.0-android-arm64v8.apk](https://github.com/localsend/localsend/releases/download/v1.19.0/LocalSend-1.19.0-android-arm64v8.apk) |
@@ -43,7 +43,7 @@
 | 9 | Hybrid Mount | v6.2.6 | 2026-11-14T11:39:33Z | [Hybrid-Mount-6.2.6-2168.zip](https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v6.2.6/Hybrid-Mount-6.2.6-2168.zip) |
 | 10 | meta-overlayfs | v1.3.1 | 2025-12-02T12:57:14Z | [meta-overlayfs-13100-1.3.1.zip](https://github.com/KernelSU-Modules-Repo/meta-overlayfs/releases/download/v1.3.1/meta-overlayfs-13100-1.3.1.zip) |
 | 11 | meta-mm | v1.0.1-sprout | 2026-01-11T11:02:55Z | [meta-magic_mount-v1.0.1-sprout-release.zip](https://github.com/KernelSU-Modules-Repo/meta-mm/releases/download/v1.0.1-sprout/meta-magic_mount-v1.0.1-sprout-release.zip) |
-| 12 | magic_mount-rs | v4.1.12 | 2026-10-30T21:41:55Z | [magic_mount_rs-4.1.12-959-arm64.zip](https://github.com/Tools-cx-app/meta-magic_mount-rs/releases/download/v4.1.12/magic_mount_rs-4.1.12-959-arm64.zip) |
+| 12 | magic_mount-rs | v4.2.0 | 2026-11-28T08:49:12Z | [magic_mount_rs-4.2.0-980-arm64.zip](https://github.com/Tools-cx-app/meta-magic_mount-rs/releases/download/v4.2.0/magic_mount_rs-4.2.0-980-arm64.zip) |
 | 13 | SukiSU Ultra | v3.0.0 | 2026-11-15T17:07:46Z | [SukiSU_Nova_v3.0.0_35000-arm64-v8a-release.apk](https://github.com/SukiSU-Nova/SukiSU-Nova/releases/download/v3.0.0/SukiSU_Nova_v3.0.0_35000-arm64-v8a-release.apk) |
 | 14 | ReSukiSU Manager Nightly | nightly | 2026-10-03T19:59:19+00:00 | [Manager-release.zip](https://nightly.link/ReSukiSU/ReSukiSU/workflows/build-manager/main/Manager-release.zip) |
 | 15 | Tricky Addon Enhanced | v5.53.1 | 2026-05-01T16:33:06Z | [TA_enhanced-v5.53.1.zip](https://github.com/Enginex0/tricky-addon-enhanced/releases/download/v5.53.1/TA_enhanced-v5.53.1.zip) |
@@ -65,7 +65,7 @@
 | 4 | sparkle | 1.26.10 | 2026-10-31T10:20:47Z | [前往下载](https://github.com/xishang0128/sparkle/releases/tag/1.26.10) |
 | 5 | AnyPortal | v0.6.31+105 | 2025-10-17T13:09:40Z | [前往下载](https://github.com/AnyPortal/AnyPortal/releases/tag/v0.6.31%2B105) |
 | 6 | ClashX.Meta | v1.4.48 | 2026-11-13T05:49:51Z | [前往下载](https://github.com/MetaCubeX/ClashX.Meta/releases/tag/v1.4.48) |
-| 7 | FlClash | v0.9.5 | 2026-11-26T08:31:49Z | [前往下载](https://github.com/chen08209/FlClash/releases/tag/v0.9.5) |
+| 7 | FlClash | v0.9.5 | 2026-11-26T08:31:49Z | [前往下载](https://github.com/concord-net/FlClash/releases/tag/v0.9.5) |
 | 8 | Clash Mi | v1.0.33.1905 | 2026-11-22T06:38:43Z | [前往下载](https://github.com/KaringX/clashmi/releases/tag/v1.0.33.1905) |
 | 9 | FlyClash | v0.3.7 | 2026-11-23T09:09:13Z | [前往下载](https://github.com/Devi766/Diodos/releases/tag/v0.3.7) |
 | 10 | clash-rs | v0.10.12 | 2026-11-14T17:07:28Z | [前往下载](https://github.com/Watfaq-legacy/clash-rs/releases/tag/v0.10.12) |
@@ -75,7 +75,7 @@
 | 14 | Pandora-Box | v1.0.26 | 2026-11-09T16:39:01Z | [前往下载](https://github.com/snakem982/Pandora-Box/releases/tag/v1.0.26) |
 | 15 | V2rayN | 7.25.6 | 2026-10-11T05:59:58Z | [前往下载](https://github.com/2dust/v2rayN/releases/tag/7.25.6) |
 | 16 | Throne | 1.4.5 | 2026-11-26T16:05:58Z | [前往下载](https://github.com/throneproj/Throne/releases/tag/1.4.5) |
-| 17 | netch | 2.0.0 | 2026-11-26T09:43:37Z | [前往下载](https://github.com/netchx/netch/releases/tag/2.0.0) |
+| 17 | netch | 2.0.0 | 2026-11-26T09:43:37Z | [前往下载](https://github.com/NetchX/Netch/releases/tag/2.0.0) |
 | 18 | Hiddify | v5.9.15 | 2026-11-19T07:44:59Z | [前往下载](https://github.com/hiddify/hiddify-app/releases/tag/v5.9.15) |
 | 19 | ClashMetaForAndroid | v2.11.37 | 2026-11-11T06:52:15Z | [前往下载](https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/v2.11.37) |
 | 20 | V2rayNG | 2.3.15 | 2026-11-01T06:59:32Z | [前往下载](https://github.com/2dust/v2rayNG/releases/tag/2.3.15) |
@@ -83,7 +83,7 @@
 | 22 | V2rayU | v5.4.1 | 2026-11-08T13:26:18Z | [前往下载](https://github.com/yanue/V2rayU/releases/tag/v5.4.1) |
 | 23 | Karing | v1.2.26.2934 | 2026-11-19T03:17:40Z | [前往下载](https://github.com/KaringX/karing/releases/tag/v1.2.26.2934) |
 | 24 | Clash for Windows | N/A | N/A | [前往下载](https://purehub.app/detail.php?id=2) |
-| 25 | Sing-box | 1.11.89-2 | 2026-11-27T00:42:22+00:00 | [前往下载](https://sing-box.sagernet.org/) |
+| 25 | Sing-box | 1.11.89-2 | 2026-11-28T01:01:21+00:00 | [前往下载](https://sing-box.sagernet.org/) |
 | 26 | v2raytun | N/A | N/A | [前往下载](https://v2raytun.com/) |
 | 27 | Surfboard | N/A | N/A | [前往下载](https://manual.getsurfboard.com) |
 | 28 | Surge | N/A | 2026-11-25T08:10:13+00:00 | [前往下载](https://nssurge.com) |
