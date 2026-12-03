@@ -14,7 +14,7 @@
 | 5 | LocalSend | v1.19.0 | 2026-11-24T15:18:46Z | [LocalSend-1.19.0-android-arm64v8.apk](https://github.com/localsend/localsend/releases/download/v1.19.0/LocalSend-1.19.0-android-arm64v8.apk) |
 | 6 | PiliPlus | 2.2.1 | 2026-11-14T08:11:53Z | [PiliPlus_android_2.2.1-217fb54f5+5655_arm64-v8a.apk](https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_android_2.2.1-217fb54f5%2B5655_arm64-v8a.apk) |
 | 7 | ServerBox | v1.0.1989 | 2026-12-01T04:44:34Z | [ServerBox_v1.0.1989_arm64.apk](https://github.com/lollipopkit/flutter_server_box/releases/download/v1.0.1989/ServerBox_v1.0.1989_arm64.apk) |
-| 8 | Salt Player | 12.6.0 | 2026-11-02T08:29:13Z | [12.6.0-2026110201-official-arm64-v8a.apk](https://github.com/Moriafly/SaltPlayerSource/releases/download/12.6.0/12.6.0-2026110201-official-arm64-v8a.apk) |
+| 8 | Salt Player | 12.8.0 | 2026-12-03T03:53:23Z | [12.8.0-2026120301-official-arm64-v8a.apk](https://github.com/Moriafly/SaltPlayerSource/releases/download/12.8.0/12.8.0-2026120301-official-arm64-v8a.apk) |
 | 9 | NewPipe | v0.29.3 | 2026-11-10T09:52:10Z | [NewPipe_v0.29.3.apk](https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.3/NewPipe_v0.29.3.apk) |
 | 10 | AntennaPod | 3.13.0 | 2026-11-25 | [de.danoeh.antennapod_3130095.apk](https://f-droid.org/repo/de.danoeh.antennapod_3130095.apk) |
 | 11 | ONLYOFFICE Documents | 10.0.0 | 2026-11-03T11:57:17+00:00 | [onlyoffice-documents.apk](https://download.onlyoffice.com/install/mobile/android/onlyoffice-documents.apk) |
@@ -24,7 +24,7 @@
 | 15 | Thunderbird Mobile | THUNDERBIRD_26_0 | 2026-12-01T02:48:51Z | [thunderbird-26.0.apk](https://github.com/thunderbird/thunderbird-android/releases/download/THUNDERBIRD_26_0/thunderbird-26.0.apk) |
 | 16 | Via | via-release-cn | 2026-11-26T09:28:06+00:00 | [via-release-cn.apk](https://res.viayoo.com/v1/via-release-cn.apk) |
 | 17 | Droid-ify | v0.7.8 | 2026-09-12T18:59:36Z | [app-release.apk](https://github.com/Droid-ify/client/releases/download/v0.7.8/app-release.apk) |
-| 18 | MT管理器 | v2.26.11 | 2026-11-03 | [MT2.26.11-target28.apk](https://pan.mt2.cn/apk/26110366/target28) |
+| 18 | MT管理器 | v2.26.12 | 2026-12-03 | [MT2.26.12-target28.apk](https://pan.mt2.cn/apk/26120347/target28) |
 <!-- APK_TABLE_END -->
 
 ### 模块下载
@@ -33,7 +33,7 @@
 | 序号 | 软件名 | 版本 | 更新时间 | 下载链接 |
 | --- | --- | --- | --- | --- |
 | 1 | APatch | 11289 | 2026-11-30T08:06:09Z | [APatch_11289_e5b8618_HEAD-release-signed.apk](https://github.com/bmax121/APatch/releases/download/11289/APatch_11289_e5b8618_HEAD-release-signed.apk) |
-| 2 | FolkPatch | 115404 | 2026-10-30T16:24:35Z | [FolkPatch_115404_0f3f42ba_on_main-release.apk](https://github.com/LyraVoid/FolkPatch/releases/download/115404/FolkPatch_115404_0f3f42ba_on_main-release.apk) |
+| 2 | FolkPatch | 115465 | 2026-12-03T15:37:58Z | [FolkPatch_115465_c458d7e1_on_main-release.apk](https://github.com/LyraVoid/FolkPatch/releases/download/115465/FolkPatch_115465_c458d7e1_on_main-release.apk) |
 | 3 | KernelSU | v3.3.1 | 2026-10-12T22:52:06Z | [KernelSU_v3.3.1_32680-release.apk](https://github.com/tiann/KernelSU/releases/download/v3.3.1/KernelSU_v3.3.1_32680-release.apk) |
 | 4 | KernelSU-KoWSU | N/A | N/A | [查看来源](https://github.com/deepongi-labs/KernelSU-KoWSU) |
 | 5 | KernelSU-Next | v3.4.2 | 2026-10-13T22:00:10Z | [KernelSU_Next_v3.4.2_33355-release.apk](https://github.com/KernelSU-Next/KernelSU-Next/releases/download/v3.4.2/KernelSU_Next_v3.4.2_33355-release.apk) |
@@ -83,14 +83,14 @@
 | 22 | V2rayU | v5.4.1 | 2026-11-08T13:26:18Z | [前往下载](https://github.com/yanue/V2rayU/releases/tag/v5.4.1) |
 | 23 | Karing | v1.2.26.2934 | 2026-11-19T03:17:40Z | [前往下载](https://github.com/KaringX/karing/releases/tag/v1.2.26.2934) |
 | 24 | Clash for Windows | N/A | N/A | [前往下载](https://purehub.app/detail.php?id=2) |
-| 25 | Sing-box | 1.11.89-2 | 2026-12-01T11:46:12+00:00 | [前往下载](https://sing-box.sagernet.org/) |
+| 25 | Sing-box | 1.11.89-2 | 2026-12-01T11:46:11+00:00 | [前往下载](https://sing-box.sagernet.org/) |
 | 26 | v2raytun | N/A | N/A | [前往下载](https://v2raytun.com/) |
 | 27 | Surfboard | N/A | N/A | [前往下载](https://manual.getsurfboard.com) |
-| 28 | Surge | N/A | 2026-11-30T14:32:50+00:00 | [前往下载](https://nssurge.com) |
+| 28 | Surge | N/A | 2026-12-03T17:02:17+00:00 | [前往下载](https://nssurge.com) |
 | 29 | Shadowrocket | 2.2.93 | 2026-10-29T03:15:39Z | [前往下载](https://apps.apple.com/ae/app/shadowrocket/id932747118?uo=4) |
 | 30 | Egern | 2.21.0 | 2026-11-04T20:40:07Z | [前往下载](https://apps.apple.com/us/app/egern/id1616105820?uo=4) |
 | 31 | Stash | 5.0.0 | 2026-11-14T17:09:45Z | [前往下载](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349?uo=4) |
-| 32 | QuantumultX | 1.8.1 | 2026-10-07T11:43:14Z | [前往下载](https://apps.apple.com/us/app/quantumult-x/id1443988620?uo=4) |
+| 32 | QuantumultX | 1.9.0 | 2026-12-03T01:52:37Z | [前往下载](https://apps.apple.com/us/app/quantumult-x/id1443988620?uo=4) |
 | 33 | Loon | 3.5.3 | 2026-10-30T08:19:03Z | [前往下载](https://apps.apple.com/in/app/loon/id1373567447?uo=4) |
 | 34 | LanceX | 2.3.57 | 2026-06-04T09:30:39Z | [前往下载](https://apps.apple.com/us/app/lancex/id1536754048) |
 | 35 | Pharos Pro | 1.8.8 | 2026-12-02T07:19:09Z | [前往下载](https://apps.apple.com/us/app/pharos-pro/id1456610173?uo=4) |
