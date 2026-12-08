@@ -13,13 +13,13 @@
 | 4 | StreamMusic | v1.3.9 | 2025-07-11T03:41:37Z | [musiver_1.3.9_arm64-v8a.apk](https://github.com/gitbobobo/StreamMusic/releases/download/v1.3.9/musiver_1.3.9_arm64-v8a.apk) |
 | 5 | LocalSend | v1.19.0 | 2026-11-24T15:18:46Z | [LocalSend-1.19.0-android-arm64v8.apk](https://github.com/localsend/localsend/releases/download/v1.19.0/LocalSend-1.19.0-android-arm64v8.apk) |
 | 6 | PiliPlus | 2.2.1 | 2026-11-14T08:11:53Z | [PiliPlus_android_2.2.1-217fb54f5+5655_arm64-v8a.apk](https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_android_2.2.1-217fb54f5%2B5655_arm64-v8a.apk) |
-| 7 | ServerBox | v1.0.2028 | 2026-12-04T09:16:20Z | [ServerBox_v1.0.2028_arm64.apk](https://github.com/lollipopkit/flutter_server_box/releases/download/v1.0.2028/ServerBox_v1.0.2028_arm64.apk) |
+| 7 | ServerBox | v1.0.2072 | 2026-12-08T09:08:13Z | [ServerBox_v1.0.2072_arm64.apk](https://github.com/lollipopkit/flutter_server_box/releases/download/v1.0.2072/ServerBox_v1.0.2072_arm64.apk) |
 | 8 | Salt Player | 12.8.0 | 2026-12-03T03:53:23Z | [12.8.0-2026120301-official-arm64-v8a.apk](https://github.com/Moriafly/SaltPlayerSource/releases/download/12.8.0/12.8.0-2026120301-official-arm64-v8a.apk) |
 | 9 | NewPipe | v0.29.3 | 2026-11-10T09:52:10Z | [NewPipe_v0.29.3.apk](https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.3/NewPipe_v0.29.3.apk) |
 | 10 | AntennaPod | 3.13.0 | 2026-11-25 | [de.danoeh.antennapod_3130095.apk](https://f-droid.org/repo/de.danoeh.antennapod_3130095.apk) |
 | 11 | ONLYOFFICE Documents | 10.0.0 | 2026-11-03T11:57:17+00:00 | [onlyoffice-documents.apk](https://download.onlyoffice.com/install/mobile/android/onlyoffice-documents.apk) |
 | 12 | InstallerX-Revived | 26.09 | 2026-09-30T05:04:25Z | [InstallerX-Revived-online-26.09.apk](https://github.com/wxxsfxyzm/InstallerX-Revived/releases/download/26.09/InstallerX-Revived-online-26.09.apk) |
-| 13 | Kazumi | 2.4.8 | 2026-12-06T14:02:10Z | [Kazumi_android_2.4.8.apk](https://github.com/Predidit/Kazumi/releases/download/2.4.8/Kazumi_android_2.4.8.apk) |
+| 13 | Kazumi | 2.4.9 | 2026-12-07T13:44:44Z | [Kazumi_android_2.4.9.apk](https://github.com/Predidit/Kazumi/releases/download/2.4.9/Kazumi_android_2.4.9.apk) |
 | 14 | Droidspaces | v7.3.0 | 2026-12-05T19:41:31Z | [Droidspaces-universal-v7.3.0-7bf4efab.apk](https://github.com/ravindu644/Droidspaces-OSS/releases/download/v7.3.0/Droidspaces-universal-v7.3.0-7bf4efab.apk) |
 | 15 | Thunderbird Mobile | THUNDERBIRD_26_0 | 2026-12-01T02:48:51Z | [thunderbird-26.0.apk](https://github.com/thunderbird/thunderbird-android/releases/download/THUNDERBIRD_26_0/thunderbird-26.0.apk) |
 | 16 | Via | via-release-cn | 2026-11-26T09:28:06+00:00 | [via-release-cn.apk](https://res.viayoo.com/v1/via-release-cn.apk) |
@@ -86,7 +86,7 @@
 | 25 | Sing-box | 1.11.89-2 | 2026-12-06T05:58:02+00:00 | [前往下载](https://sing-box.sagernet.org/) |
 | 26 | v2raytun | N/A | N/A | [前往下载](https://v2raytun.com/) |
 | 27 | Surfboard | N/A | N/A | [前往下载](https://manual.getsurfboard.com) |
-| 28 | Surge | N/A | 2026-12-03T17:02:17+00:00 | [前往下载](https://nssurge.com) |
+| 28 | Surge | N/A | 2026-12-07T14:06:57+00:00 | [前往下载](https://nssurge.com) |
 | 29 | Shadowrocket | 2.2.93 | 2026-10-29T03:15:39Z | [前往下载](https://apps.apple.com/ae/app/shadowrocket/id932747118?uo=4) |
 | 30 | Egern | 2.21.0 | 2026-11-04T20:40:07Z | [前往下载](https://apps.apple.com/us/app/egern/id1616105820?uo=4) |
 | 31 | Stash | 5.0.0 | 2026-11-14T17:09:45Z | [前往下载](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349?uo=4) |
