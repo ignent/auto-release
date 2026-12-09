@@ -66,7 +66,7 @@
 | 5 | AnyPortal | v0.6.31+105 | 2025-10-17T13:09:40Z | [前往下载](https://github.com/AnyPortal/AnyPortal/releases/tag/v0.6.31%2B105) |
 | 6 | ClashX.Meta | v1.4.48 | 2026-11-13T05:49:51Z | [前往下载](https://github.com/MetaCubeX/ClashX.Meta/releases/tag/v1.4.48) |
 | 7 | FlClash | v0.9.5 | 2026-11-26T08:31:49Z | [前往下载](https://github.com/concord-net/FlClash/releases/tag/v0.9.5) |
-| 8 | Clash Mi | v1.0.33.1905 | 2026-11-22T06:38:43Z | [前往下载](https://github.com/KaringX/clashmi/releases/tag/v1.0.33.1905) |
+| 8 | Clash Mi | v1.0.34.2003 | 2026-12-07T05:34:48Z | [前往下载](https://github.com/KaringX/clashmi/releases/tag/v1.0.34.2003) |
 | 9 | FlyClash | v0.3.7 | 2026-11-23T09:09:13Z | [前往下载](https://github.com/Devi766/Diodos/releases/tag/v0.3.7) |
 | 10 | clash-rs | v0.11.0 | 2026-12-04T02:34:14Z | [前往下载](https://github.com/Watfaq/clash-rs/releases/tag/v0.11.0) |
 | 11 | GUI.for.Clash | v1.29.0 | 2026-11-10T14:13:07Z | [前往下载](https://github.com/GUI-for-Cores/GUI.for.Clash/releases/tag/v1.29.0) |
@@ -75,7 +75,7 @@
 | 14 | Pandora-Box | v1.0.26 | 2026-11-09T16:39:01Z | [前往下载](https://github.com/snakem982/Pandora-Box/releases/tag/v1.0.26) |
 | 15 | V2rayN | 7.25.6 | 2026-10-11T05:59:58Z | [前往下载](https://github.com/2dust/v2rayN/releases/tag/7.25.6) |
 | 16 | Throne | 1.4.6 | 2026-12-02T01:21:40Z | [前往下载](https://github.com/throneproj/Throne/releases/tag/1.4.6) |
-| 17 | netch | 2.1.4 | 2026-11-30T07:58:03Z | [前往下载](https://github.com/netchx/netch/releases/tag/2.1.4) |
+| 17 | netch | 2.1.5 | 2026-12-08T17:09:01Z | [前往下载](https://github.com/netchx/netch/releases/tag/2.1.5) |
 | 18 | Hiddify | v5.9.15 | 2026-11-19T07:44:59Z | [前往下载](https://github.com/hiddify/hiddify-app/releases/tag/v5.9.15) |
 | 19 | ClashMetaForAndroid | v2.11.37 | 2026-11-11T06:52:15Z | [前往下载](https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/v2.11.37) |
 | 20 | V2rayNG | 2.3.15 | 2026-11-01T06:59:32Z | [前往下载](https://github.com/2dust/v2rayNG/releases/tag/2.3.15) |
