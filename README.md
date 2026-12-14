@@ -11,7 +11,7 @@
 | 2 | FlClash | v0.9.5 | 2026-11-26T08:31:49Z | [FlClash-0.9.5-android-arm64.apk](https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-android-arm64.apk) |
 | 3 | 阅读 | 3.25 | 2024-08-16T04:49:21Z | [legado_app_3.25.apk](https://github.com/gedoor/legado/releases/download/3.25/legado_app_3.25.apk) |
 | 4 | StreamMusic | v1.3.9 | 2025-07-11T03:41:37Z | [musiver_1.3.9_arm64-v8a.apk](https://github.com/gitbobobo/StreamMusic/releases/download/v1.3.9/musiver_1.3.9_arm64-v8a.apk) |
-| 5 | LocalSend | v1.19.0 | 2026-11-24T15:18:46Z | [LocalSend-1.19.0-android-arm64v8.apk](https://github.com/localsend/localsend/releases/download/v1.19.0/LocalSend-1.19.0-android-arm64v8.apk) |
+| 5 | LocalSend | v1.19.1 | 2026-12-12T13:22:09Z | [LocalSend-1.19.1-android-arm64v8.apk](https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-arm64v8.apk) |
 | 6 | PiliPlus | 2.2.1 | 2026-11-14T08:11:53Z | [PiliPlus_android_2.2.1-217fb54f5+5655_arm64-v8a.apk](https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_android_2.2.1-217fb54f5%2B5655_arm64-v8a.apk) |
 | 7 | ServerBox | v1.0.2072 | 2026-12-08T09:08:13Z | [ServerBox_v1.0.2072_arm64.apk](https://github.com/lollipopkit/flutter_server_box/releases/download/v1.0.2072/ServerBox_v1.0.2072_arm64.apk) |
 | 8 | Salt Player | 12.9.0 | 2026-12-10T05:53:36Z | [12.9.0-2026121004-official-arm64-v8a.apk](https://github.com/Moriafly/SaltPlayerSource/releases/download/12.9.0/12.9.0-2026121004-official-arm64-v8a.apk) |
@@ -19,8 +19,8 @@
 | 10 | AntennaPod | 3.13.0 | 2026-11-25 | [de.danoeh.antennapod_3130095.apk](https://f-droid.org/repo/de.danoeh.antennapod_3130095.apk) |
 | 11 | ONLYOFFICE Documents | 10.0.0 | 2026-11-03T11:57:17+00:00 | [onlyoffice-documents.apk](https://download.onlyoffice.com/install/mobile/android/onlyoffice-documents.apk) |
 | 12 | InstallerX-Revived | 26.09 | 2026-09-30T05:04:25Z | [InstallerX-Revived-online-26.09.apk](https://github.com/wxxsfxyzm/InstallerX-Revived/releases/download/26.09/InstallerX-Revived-online-26.09.apk) |
-| 13 | Kazumi | 2.4.9 | 2026-12-07T13:44:44Z | [Kazumi_android_2.4.9.apk](https://github.com/Predidit/Kazumi/releases/download/2.4.9/Kazumi_android_2.4.9.apk) |
-| 14 | Droidspaces | v7.3.0 | 2026-12-05T19:41:31Z | [Droidspaces-universal-v7.3.0-7bf4efab.apk](https://github.com/ravindu644/Droidspaces-OSS/releases/download/v7.3.0/Droidspaces-universal-v7.3.0-7bf4efab.apk) |
+| 13 | Kazumi | 2.5.0 | 2026-12-13T11:51:25Z | [Kazumi_android_2.5.0.apk](https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_android_2.5.0.apk) |
+| 14 | Droidspaces | v7.5.0 | 2026-12-13T15:22:49Z | [Droidspaces-universal-v7.5.0.apk](https://github.com/ravindu644/Droidspaces-OSS/releases/download/v7.5.0/Droidspaces-universal-v7.5.0.apk) |
 | 15 | Thunderbird Mobile | THUNDERBIRD_26_0 | 2026-12-01T02:48:51Z | [thunderbird-26.0.apk](https://github.com/thunderbird/thunderbird-android/releases/download/THUNDERBIRD_26_0/thunderbird-26.0.apk) |
 | 16 | Via | via-release-cn | 2026-12-10T08:22:20+00:00 | [via-release-cn.apk](https://res.viayoo.com/v1/via-release-cn.apk) |
 | 17 | Droid-ify | v0.7.8 | 2026-09-12T18:59:36Z | [app-release.apk](https://github.com/Droid-ify/client/releases/download/v0.7.8/app-release.apk) |
@@ -34,7 +34,7 @@
 | --- | --- | --- | --- | --- |
 | 1 | APatch | 11307 | 2026-12-09T19:33:42Z | [APatch_11307_6ccd02f_HEAD-release-signed.apk](https://github.com/bmax121/APatch/releases/download/11307/APatch_11307_6ccd02f_HEAD-release-signed.apk) |
 | 2 | FolkPatch | 115465 | 2026-12-03T15:37:58Z | [FolkPatch_115465_c458d7e1_on_main-release.apk](https://github.com/LyraVoid/FolkPatch/releases/download/115465/FolkPatch_115465_c458d7e1_on_main-release.apk) |
-| 3 | KernelSU | v3.3.1 | 2026-10-12T22:52:06Z | [KernelSU_v3.3.1_32680-release.apk](https://github.com/tiann/KernelSU/releases/download/v3.3.1/KernelSU_v3.3.1_32680-release.apk) |
+| 3 | KernelSU | v3.3.2 | 2026-12-12T11:05:56Z | [KernelSU_v3.3.2_32767-release.apk](https://github.com/tiann/KernelSU/releases/download/v3.3.2/KernelSU_v3.3.2_32767-release.apk) |
 | 4 | KernelSU-KoWSU | N/A | N/A | [查看来源](https://github.com/deepongi-labs/KernelSU-KoWSU) |
 | 5 | KernelSU-Next | v3.4.2 | 2026-10-13T22:00:10Z | [KernelSU_Next_v3.4.2_33355-release.apk](https://github.com/KernelSU-Next/KernelSU-Next/releases/download/v3.4.2/KernelSU_Next_v3.4.2_33355-release.apk) |
 | 6 | FuseFixer | 38 | 2026-04-14T07:34:32Z | [FuseFixer-38-3574975-1776151966656-release.apk](https://github.com/5ec1cff/FuseFixer/releases/download/38/FuseFixer-38-3574975-1776151966656-release.apk) |
@@ -43,7 +43,7 @@
 | 9 | Hybrid Mount | v6.2.6 | 2026-11-14T11:39:33Z | [Hybrid-Mount-6.2.6-2168.zip](https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v6.2.6/Hybrid-Mount-6.2.6-2168.zip) |
 | 10 | meta-overlayfs | v1.3.1 | 2025-12-02T12:57:14Z | [meta-overlayfs-13100-1.3.1.zip](https://github.com/KernelSU-Modules-Repo/meta-overlayfs/releases/download/v1.3.1/meta-overlayfs-13100-1.3.1.zip) |
 | 11 | meta-mm | v1.0.1-sprout | 2026-01-11T11:02:55Z | [meta-magic_mount-v1.0.1-sprout-release.zip](https://github.com/KernelSU-Modules-Repo/meta-mm/releases/download/v1.0.1-sprout/meta-magic_mount-v1.0.1-sprout-release.zip) |
-| 12 | magic_mount-rs | v4.2.0 | 2026-11-28T08:49:12Z | [magic_mount_rs-4.2.0-980-arm64.zip](https://github.com/Tools-cx-app/meta-magic_mount-rs/releases/download/v4.2.0/magic_mount_rs-4.2.0-980-arm64.zip) |
+| 12 | magic_mount-rs | v4.2.1 | 2026-12-12T13:56:07Z | [magic_mount_rs-4.2.1-999-arm64.zip](https://github.com/Tools-cx-app/meta-magic_mount-rs/releases/download/v4.2.1/magic_mount_rs-4.2.1-999-arm64.zip) |
 | 13 | SukiSU Ultra | v3.0.0 | 2026-11-15T17:07:46Z | [SukiSU_Nova_v3.0.0_35000-arm64-v8a-release.apk](https://github.com/SukiSU-Nova/SukiSU-Nova/releases/download/v3.0.0/SukiSU_Nova_v3.0.0_35000-arm64-v8a-release.apk) |
 | 14 | ReSukiSU Manager Nightly | nightly | 2026-10-03T19:59:19+00:00 | [Manager-release.zip](https://nightly.link/ReSukiSU/ReSukiSU/workflows/build-manager/main/Manager-release.zip) |
 | 15 | Tricky Addon Enhanced | v5.53.1 | 2026-05-01T16:33:06Z | [TA_enhanced-v5.53.1.zip](https://github.com/Enginex0/tricky-addon-enhanced/releases/download/v5.53.1/TA_enhanced-v5.53.1.zip) |
@@ -68,32 +68,32 @@
 | 7 | FlClash | v0.9.5 | 2026-11-26T08:31:49Z | [前往下载](https://github.com/concord-net/FlClash/releases/tag/v0.9.5) |
 | 8 | Clash Mi | v1.0.34.2003 | 2026-12-07T05:34:48Z | [前往下载](https://github.com/KaringX/clashmi/releases/tag/v1.0.34.2003) |
 | 9 | FlyClash | v0.3.7 | 2026-11-23T09:09:13Z | [前往下载](https://github.com/Devi766/Diodos/releases/tag/v0.3.7) |
-| 10 | clash-rs | v0.11.0 | 2026-12-04T02:34:14Z | [前往下载](https://github.com/Watfaq/clash-rs/releases/tag/v0.11.0) |
+| 10 | clash-rs | v0.12.0 | 2026-12-11T22:24:22Z | [前往下载](https://github.com/Watfaq/clash-rs/releases/tag/v0.12.0) |
 | 11 | GUI.for.Clash | v1.29.0 | 2026-11-10T14:13:07Z | [前往下载](https://github.com/GUI-for-Cores/GUI.for.Clash/releases/tag/v1.29.0) |
 | 12 | GUI.for.Singbox | v1.29.0 | 2026-11-10T14:28:10Z | [前往下载](https://github.com/GUI-for-Cores/GUI.for.SingBox/releases/tag/v1.29.0) |
-| 13 | singbox for windows | v2.4.0 | 2026-10-31T05:51:06Z | [前往下载](https://github.com/xinggaoya/sing-box-windows/releases/tag/v2.4.0) |
+| 13 | singbox for windows | v2.5.0 | 2026-12-11T15:31:21Z | [前往下载](https://github.com/xinggaoya/sing-box-windows/releases/tag/v2.5.0) |
 | 14 | Pandora-Box | v1.0.26 | 2026-11-09T16:39:01Z | [前往下载](https://github.com/snakem982/Pandora-Box/releases/tag/v1.0.26) |
 | 15 | V2rayN | 7.25.6 | 2026-10-11T05:59:58Z | [前往下载](https://github.com/2dust/v2rayN/releases/tag/7.25.6) |
 | 16 | Throne | 1.4.6 | 2026-12-02T01:21:40Z | [前往下载](https://github.com/throneproj/Throne/releases/tag/1.4.6) |
-| 17 | netch | 2.1.5 | 2026-12-08T17:09:01Z | [前往下载](https://github.com/netchx/netch/releases/tag/2.1.5) |
+| 17 | netch | 2.1.6 | 2026-12-14T09:37:03Z | [前往下载](https://github.com/netchx/netch/releases/tag/2.1.6) |
 | 18 | Hiddify | v5.9.15 | 2026-11-19T07:44:59Z | [前往下载](https://github.com/hiddify/hiddify-app/releases/tag/v5.9.15) |
-| 19 | ClashMetaForAndroid | v2.11.37 | 2026-11-11T06:52:15Z | [前往下载](https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/v2.11.37) |
+| 19 | ClashMetaForAndroid | v2.11.38 | 2026-12-12T09:38:44Z | [前往下载](https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/v2.11.38) |
 | 20 | V2rayNG | 2.3.15 | 2026-11-01T06:59:32Z | [前往下载](https://github.com/2dust/v2rayNG/releases/tag/2.3.15) |
 | 21 | Nekobox | 1.4.2 | 2026-02-09T03:55:00Z | [前往下载](https://github.com/MatsuriDayo/NekoBoxForAndroid/releases/tag/1.4.2) |
 | 22 | V2rayU | v5.4.1 | 2026-11-08T13:26:18Z | [前往下载](https://github.com/yanue/V2rayU/releases/tag/v5.4.1) |
-| 23 | Karing | v1.2.26.2934 | 2026-11-19T03:17:40Z | [前往下载](https://github.com/KaringX/karing/releases/tag/v1.2.26.2934) |
+| 23 | Karing | v1.2.28.3100 | 2026-12-13T10:06:37Z | [前往下载](https://github.com/KaringX/karing/releases/tag/v1.2.28.3100) |
 | 24 | Clash for Windows | N/A | N/A | [前往下载](https://purehub.app/detail.php?id=2) |
-| 25 | Sing-box | 1.11.89-2 | 2026-12-11T00:57:00+00:00 | [前往下载](https://sing-box.sagernet.org/) |
+| 25 | Sing-box | N/A | 2026-12-14T05:17:45+00:00 | [前往下载](https://sing-box.sagernet.org/) |
 | 26 | v2raytun | N/A | N/A | [前往下载](https://v2raytun.com/) |
 | 27 | Surfboard | N/A | N/A | [前往下载](https://manual.getsurfboard.com) |
-| 28 | Surge | N/A | 2026-12-10T08:21:14+00:00 | [前往下载](https://nssurge.com) |
+| 28 | Surge | N/A | 2026-12-14T02:41:34+00:00 | [前往下载](https://nssurge.com) |
 | 29 | Shadowrocket | 2.2.93 | 2026-10-29T03:15:39Z | [前往下载](https://apps.apple.com/ae/app/shadowrocket/id932747118?uo=4) |
-| 30 | Egern | 2.21.0 | 2026-11-04T20:40:07Z | [前往下载](https://apps.apple.com/us/app/egern/id1616105820?uo=4) |
-| 31 | Stash | 5.0.0 | 2026-11-14T17:09:45Z | [前往下载](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349?uo=4) |
-| 32 | QuantumultX | 1.9.0 | 2026-12-03T01:52:37Z | [前往下载](https://apps.apple.com/us/app/quantumult-x/id1443988620?uo=4) |
+| 30 | Egern | 2.22.0 | 2026-12-11T22:45:20Z | [前往下载](https://apps.apple.com/us/app/egern/id1616105820?uo=4) |
+| 31 | Stash | 5.1.0 | 2026-12-11T14:37:55Z | [前往下载](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349?uo=4) |
+| 32 | QuantumultX | 1.9.1 | 2026-12-11T02:19:04Z | [前往下载](https://apps.apple.com/us/app/quantumult-x/id1443988620?uo=4) |
 | 33 | Loon | 3.5.4 | 2026-12-10T09:06:00Z | [前往下载](https://apps.apple.com/in/app/loon/id1373567447?uo=4) |
 | 34 | LanceX | 2.3.57 | 2026-06-04T09:30:39Z | [前往下载](https://apps.apple.com/us/app/lancex/id1536754048) |
-| 35 | Pharos Pro | 1.8.8 | 2026-12-02T07:19:09Z | [前往下载](https://apps.apple.com/us/app/pharos-pro/id1456610173?uo=4) |
+| 35 | Pharos Pro | 1.8.9 | 2026-12-11T22:44:19Z | [前往下载](https://apps.apple.com/us/app/pharos-pro/id1456610173?uo=4) |
 | 36 | strisand | 1.7.1 | 2026-11-11T08:42:42Z | [前往下载](https://apps.apple.com/us/app/streisand/id6450534064?uo=4) |
 | 37 | Potatso | 3.5.0 | 2026-12-03T23:37:30Z | [前往下载](https://apps.apple.com/us/app/potatso/id1239860606?uo=4) |
 | 38 | kitsunebi | 2.3.6 | 2020-01-17T18:34:45Z | [前往下载](https://apps.apple.com/us/app/kitsunebi-proxy-utility/id1446584073?uo=4) |
@@ -101,7 +101,7 @@
 | 40 | Spectre | 2.0.7 | 2026-09-14T08:59:04Z | [前往下载](https://apps.apple.com/us/app/spectre-vpn/id1508712998?uo=4) |
 | 41 | vproxy | N/A | N/A | [前往下载](https://vx.5vnetwork.com/zh) |
 | 42 | V2Box | 10.2.1 | 2026-11-30T20:10:57Z | [前往下载](https://apps.apple.com/us/app/v2box-v2ray-client/id6446814690?uo=4) |
-| 43 | Passwall | 26.12.1-1 | 2026-12-01T15:10:27Z | [前往下载](https://github.com/Openwrt-Passwall/openwrt-passwall/releases/tag/26.12.1-1) |
+| 43 | Passwall | 26.12.13-1 | 2026-12-13T15:22:28Z | [前往下载](https://github.com/Openwrt-Passwall/openwrt-passwall/releases/tag/26.12.13-1) |
 | 44 | OpenClash | v0.48.002 | 2026-10-12T03:40:07Z | [前往下载](https://github.com/vernesong/OpenClash/releases/tag/v0.48.002) |
-| 45 | homeproxy | fadaa67 | 2026-10-02T07:58:18Z | [前往下载](https://github.com/immortalwrt/homeproxy/releases/tag/fadaa67) |
+| 45 | homeproxy | fadaa67 | 2026-10-02T07:58:18Z | [前往下载](https://github.com/immortalwrt/homeproxy/commit/fadaa676104f59ff6ace480a780a258d846d0aec) |
 <!-- PROXY_CLIENT_TABLE_END -->
