@@ -8,7 +8,7 @@
 | 序号 | 软件名 | 版本 | 更新时间 | 下载链接 |
 | --- | --- | --- | --- | --- |
 | 1 | Breezy Weather | v6.2.2 | 2026-08-23T08:24:42Z | [breezy-weather-arm64-v8a-v6.2.2_standard.apk](https://github.com/breezy-weather/breezy-weather/releases/download/v6.2.2/breezy-weather-arm64-v8a-v6.2.2_standard.apk) |
-| 2 | FlClash | v0.9.5 | 2026-11-26T08:31:49Z | [FlClash-0.9.5-android-arm64.apk](https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-android-arm64.apk) |
+| 2 | FlClash | v0.9.6 | 2026-12-15T10:39:25Z | [FlClash-0.9.6-android-arm64.apk](https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-android-arm64.apk) |
 | 3 | 阅读 | 3.25 | 2024-08-16T04:49:21Z | [legado_app_3.25.apk](https://github.com/gedoor/legado/releases/download/3.25/legado_app_3.25.apk) |
 | 4 | StreamMusic | v1.3.9 | 2025-07-11T03:41:37Z | [musiver_1.3.9_arm64-v8a.apk](https://github.com/gitbobobo/StreamMusic/releases/download/v1.3.9/musiver_1.3.9_arm64-v8a.apk) |
 | 5 | LocalSend | v1.19.1 | 2026-12-12T13:22:09Z | [LocalSend-1.19.1-android-arm64v8.apk](https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-arm64v8.apk) |
@@ -21,7 +21,7 @@
 | 12 | InstallerX-Revived | 26.09 | 2026-09-30T05:04:25Z | [InstallerX-Revived-online-26.09.apk](https://github.com/wxxsfxyzm/InstallerX-Revived/releases/download/26.09/InstallerX-Revived-online-26.09.apk) |
 | 13 | Kazumi | 2.5.0 | 2026-12-13T11:51:25Z | [Kazumi_android_2.5.0.apk](https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_android_2.5.0.apk) |
 | 14 | Droidspaces | v7.5.0 | 2026-12-13T15:22:49Z | [Droidspaces-universal-v7.5.0.apk](https://github.com/ravindu644/Droidspaces-OSS/releases/download/v7.5.0/Droidspaces-universal-v7.5.0.apk) |
-| 15 | Thunderbird Mobile | THUNDERBIRD_26_0 | 2026-12-01T02:48:51Z | [thunderbird-26.0.apk](https://github.com/thunderbird/thunderbird-android/releases/download/THUNDERBIRD_26_0/thunderbird-26.0.apk) |
+| 15 | Thunderbird Mobile | K9MAIL_26_1 | 2026-12-14T16:41:16Z | [k9mail-26.1.apk](https://github.com/thunderbird/thunderbird-android/releases/download/K9MAIL_26_1/k9mail-26.1.apk) |
 | 16 | Via | via-release-cn | 2026-12-10T08:22:20+00:00 | [via-release-cn.apk](https://res.viayoo.com/v1/via-release-cn.apk) |
 | 17 | Droid-ify | v0.7.8 | 2026-09-12T18:59:36Z | [app-release.apk](https://github.com/Droid-ify/client/releases/download/v0.7.8/app-release.apk) |
 | 18 | MT管理器 | v2.26.12 | 2026-12-03 | [MT2.26.12-target28.apk](https://pan.mt2.cn/apk/26120347/target28) |
@@ -59,13 +59,13 @@
 <!-- PROXY_CLIENT_TABLE_START -->
 | 序号 | 软件名 | 版本 | 更新时间 | 下载链接 |
 | --- | --- | --- | --- | --- |
-| 1 | Clash-verge-rev | v2.5.10 | 2026-11-03T10:04:21Z | [前往下载](https://github.com/clash-verge-rev/clash-verge-rev/releases/tag/v2.5.10) |
+| 1 | Clash-verge-rev | v2.6.0 | 2026-12-15T10:03:04Z | [前往下载](https://github.com/clash-verge-rev/clash-verge-rev/releases/tag/v2.6.0) |
 | 2 | Clash-nyanpasu | v2.0.1 | 2026-10-31T07:45:15Z | [前往下载](https://github.com/libnyanpasu/clash-nyanpasu/releases/tag/v2.0.1) |
 | 3 | clash-party | v2.0.5 | 2026-11-20T04:09:45Z | [前往下载](https://github.com/mihomo-party-org/clash-party/releases/tag/v2.0.5) |
 | 4 | sparkle | 1.26.11 | 2026-11-30T16:56:48Z | [前往下载](https://github.com/xishang0128/sparkle/releases/tag/1.26.11) |
 | 5 | AnyPortal | v0.6.31+105 | 2025-10-17T13:09:40Z | [前往下载](https://github.com/AnyPortal/AnyPortal/releases/tag/v0.6.31%2B105) |
 | 6 | ClashX.Meta | v1.4.48 | 2026-11-13T05:49:51Z | [前往下载](https://github.com/MetaCubeX/ClashX.Meta/releases/tag/v1.4.48) |
-| 7 | FlClash | v0.9.5 | 2026-11-26T08:31:49Z | [前往下载](https://github.com/concord-net/FlClash/releases/tag/v0.9.5) |
+| 7 | FlClash | v0.9.6 | 2026-12-15T10:39:25Z | [前往下载](https://github.com/concord-net/FlClash/releases/tag/v0.9.6) |
 | 8 | Clash Mi | v1.0.34.2003 | 2026-12-07T05:34:48Z | [前往下载](https://github.com/KaringX/clashmi/releases/tag/v1.0.34.2003) |
 | 9 | FlyClash | v0.3.7 | 2026-11-23T09:09:13Z | [前往下载](https://github.com/Devi766/Diodos/releases/tag/v0.3.7) |
 | 10 | clash-rs | v0.12.0 | 2026-12-11T22:24:22Z | [前往下载](https://github.com/Watfaq/clash-rs/releases/tag/v0.12.0) |
@@ -75,7 +75,7 @@
 | 14 | Pandora-Box | v1.0.26 | 2026-11-09T16:39:01Z | [前往下载](https://github.com/snakem982/Pandora-Box/releases/tag/v1.0.26) |
 | 15 | V2rayN | 7.25.6 | 2026-10-11T05:59:58Z | [前往下载](https://github.com/2dust/v2rayN/releases/tag/7.25.6) |
 | 16 | Throne | 1.4.6 | 2026-12-02T01:21:40Z | [前往下载](https://github.com/throneproj/Throne/releases/tag/1.4.6) |
-| 17 | netch | 2.1.6 | 2026-12-14T09:37:03Z | [前往下载](https://github.com/netchx/netch/releases/tag/2.1.6) |
+| 17 | netch | 2.2.0 | 2026-12-15T10:05:49Z | [前往下载](https://github.com/netchx/netch/releases/tag/2.2.0) |
 | 18 | Hiddify | v5.9.15 | 2026-11-19T07:44:59Z | [前往下载](https://github.com/hiddify/hiddify-app/releases/tag/v5.9.15) |
 | 19 | ClashMetaForAndroid | v2.11.38 | 2026-12-12T09:38:44Z | [前往下载](https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/v2.11.38) |
 | 20 | V2rayNG | 2.3.15 | 2026-11-01T06:59:32Z | [前往下载](https://github.com/2dust/v2rayNG/releases/tag/2.3.15) |
@@ -83,7 +83,7 @@
 | 22 | V2rayU | v5.4.1 | 2026-11-08T13:26:18Z | [前往下载](https://github.com/yanue/V2rayU/releases/tag/v5.4.1) |
 | 23 | Karing | v1.2.28.3100 | 2026-12-13T10:06:37Z | [前往下载](https://github.com/KaringX/karing/releases/tag/v1.2.28.3100) |
 | 24 | Clash for Windows | N/A | N/A | [前往下载](https://purehub.app/detail.php?id=2) |
-| 25 | Sing-box | N/A | 2026-12-14T05:17:45+00:00 | [前往下载](https://sing-box.sagernet.org/) |
+| 25 | Sing-box | N/A | 2026-12-15T08:09:20+00:00 | [前往下载](https://sing-box.sagernet.org/) |
 | 26 | v2raytun | N/A | N/A | [前往下载](https://v2raytun.com/) |
 | 27 | Surfboard | N/A | N/A | [前往下载](https://manual.getsurfboard.com) |
 | 28 | Surge | N/A | 2026-12-14T02:41:34+00:00 | [前往下载](https://nssurge.com) |
@@ -95,7 +95,7 @@
 | 34 | LanceX | 2.3.57 | 2026-06-04T09:30:39Z | [前往下载](https://apps.apple.com/us/app/lancex/id1536754048) |
 | 35 | Pharos Pro | 1.8.9 | 2026-12-11T22:44:19Z | [前往下载](https://apps.apple.com/us/app/pharos-pro/id1456610173?uo=4) |
 | 36 | strisand | 1.7.1 | 2026-11-11T08:42:42Z | [前往下载](https://apps.apple.com/us/app/streisand/id6450534064?uo=4) |
-| 37 | Potatso | 3.5.0 | 2026-12-03T23:37:30Z | [前往下载](https://apps.apple.com/us/app/potatso/id1239860606?uo=4) |
+| 37 | Potatso | 3.6.0 | 2026-12-14T20:33:45Z | [前往下载](https://apps.apple.com/us/app/potatso/id1239860606?uo=4) |
 | 38 | kitsunebi | 2.3.6 | 2020-01-17T18:34:45Z | [前往下载](https://apps.apple.com/us/app/kitsunebi-proxy-utility/id1446584073?uo=4) |
 | 39 | oneclick | 2.5.0 | 2022-01-22T01:52:36Z | [前往下载](https://apps.apple.com/us/app/oneclick-safe-easy-fast/id1545555197?uo=4) |
 | 40 | Spectre | 2.0.7 | 2026-09-14T08:59:04Z | [前往下载](https://apps.apple.com/us/app/spectre-vpn/id1508712998?uo=4) |
