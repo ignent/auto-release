@@ -7,13 +7,13 @@
 <!-- APK_TABLE_START -->
 | 序号 | 软件名 | 版本 | 更新时间 | 下载链接 |
 | --- | --- | --- | --- | --- |
-| 1 | Breezy Weather | v6.2.2 | 2026-08-23T08:24:42Z | [breezy-weather-arm64-v8a-v6.2.2_standard.apk](https://github.com/breezy-weather/breezy-weather/releases/download/v6.2.2/breezy-weather-arm64-v8a-v6.2.2_standard.apk) |
+| 1 | Breezy Weather | v6.2.3 | 2026-12-16T13:27:25Z | [breezy-weather-arm64-v8a-v6.2.3_standard.apk](https://github.com/breezy-weather/breezy-weather/releases/download/v6.2.3/breezy-weather-arm64-v8a-v6.2.3_standard.apk) |
 | 2 | FlClash | v0.9.6 | 2026-12-15T10:39:25Z | [FlClash-0.9.6-android-arm64.apk](https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-android-arm64.apk) |
 | 3 | 阅读 | 3.25 | 2024-08-16T04:49:21Z | [legado_app_3.25.apk](https://github.com/gedoor/legado/releases/download/3.25/legado_app_3.25.apk) |
 | 4 | StreamMusic | v1.3.9 | 2025-07-11T03:41:37Z | [musiver_1.3.9_arm64-v8a.apk](https://github.com/gitbobobo/StreamMusic/releases/download/v1.3.9/musiver_1.3.9_arm64-v8a.apk) |
 | 5 | LocalSend | v1.19.1 | 2026-12-12T13:22:09Z | [LocalSend-1.19.1-android-arm64v8.apk](https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-arm64v8.apk) |
 | 6 | PiliPlus | 2.2.1 | 2026-11-14T08:11:53Z | [PiliPlus_android_2.2.1-217fb54f5+5655_arm64-v8a.apk](https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_android_2.2.1-217fb54f5%2B5655_arm64-v8a.apk) |
-| 7 | ServerBox | v1.0.2072 | 2026-12-08T09:08:13Z | [ServerBox_v1.0.2072_arm64.apk](https://github.com/lollipopkit/ServerBox/releases/download/v1.0.2072/ServerBox_v1.0.2072_arm64.apk) |
+| 7 | ServerBox | v1.0.2129 | 2026-12-16T15:39:08Z | [ServerBox_v1.0.2129_arm64.apk](https://github.com/lollipopkit/ServerBox/releases/download/v1.0.2129/ServerBox_v1.0.2129_arm64.apk) |
 | 8 | Salt Player | 12.9.0 | 2026-12-10T05:53:36Z | [12.9.0-2026121004-official-arm64-v8a.apk](https://github.com/Moriafly/SaltPlayerSource/releases/download/12.9.0/12.9.0-2026121004-official-arm64-v8a.apk) |
 | 9 | NewPipe | v0.29.3 | 2026-11-10T09:52:10Z | [NewPipe_v0.29.3.apk](https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.3/NewPipe_v0.29.3.apk) |
 | 10 | AntennaPod | 3.13.0 | 2026-11-25 | [de.danoeh.antennapod_3130095.apk](https://f-droid.org/repo/de.danoeh.antennapod_3130095.apk) |
@@ -65,9 +65,9 @@
 | 4 | sparkle | 1.26.11 | 2026-11-30T16:56:48Z | [前往下载](https://github.com/xishang0128/sparkle/releases/tag/1.26.11) |
 | 5 | AnyPortal | v0.6.31+105 | 2025-10-17T13:09:40Z | [前往下载](https://github.com/AnyPortal/AnyPortal/releases/tag/v0.6.31%2B105) |
 | 6 | ClashX.Meta | v1.4.48 | 2026-11-13T05:49:51Z | [前往下载](https://github.com/MetaCubeX/ClashX.Meta/releases/tag/v1.4.48) |
-| 7 | FlClash | v0.9.6 | 2026-12-15T10:39:25Z | [前往下载](https://github.com/chen08209/FlClash/releases/tag/v0.9.6) |
+| 7 | FlClash | v0.9.6 | 2026-12-15T10:39:25Z | [前往下载](https://github.com/concord-net/FlClash/releases/tag/v0.9.6) |
 | 8 | Clash Mi | v1.0.34.2003 | 2026-12-07T05:34:48Z | [前往下载](https://github.com/KaringX/clashmi/releases/tag/v1.0.34.2003) |
-| 9 | FlyClash | v0.3.7 | 2026-11-23T09:09:13Z | [前往下载](https://github.com/GtxFury/FlyClash/releases/tag/v0.3.7) |
+| 9 | FlyClash | v0.3.7 | 2026-11-23T09:09:13Z | [前往下载](https://github.com/Devi766/Diodos/releases/tag/v0.3.7) |
 | 10 | clash-rs | v0.12.0 | 2026-12-11T22:24:22Z | [前往下载](https://github.com/Watfaq/clash-rs/releases/tag/v0.12.0) |
 | 11 | GUI.for.Clash | v1.29.0 | 2026-11-10T14:13:07Z | [前往下载](https://github.com/GUI-for-Cores/GUI.for.Clash/releases/tag/v1.29.0) |
 | 12 | GUI.for.Singbox | v1.29.0 | 2026-11-10T14:28:10Z | [前往下载](https://github.com/GUI-for-Cores/GUI.for.SingBox/releases/tag/v1.29.0) |
