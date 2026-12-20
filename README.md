@@ -33,7 +33,7 @@
 | 序号 | 软件名 | 版本 | 更新时间 | 下载链接 |
 | --- | --- | --- | --- | --- |
 | 1 | APatch | 11307 | 2026-12-09T19:33:42Z | [APatch_11307_6ccd02f_HEAD-release-signed.apk](https://github.com/bmax121/APatch/releases/download/11307/APatch_11307_6ccd02f_HEAD-release-signed.apk) |
-| 2 | FolkPatch | 115465 | 2026-12-03T15:37:58Z | [FolkPatch_115465_c458d7e1_on_main-release.apk](https://github.com/LyraVoid/FolkPatch/releases/download/115465/FolkPatch_115465_c458d7e1_on_main-release.apk) |
+| 2 | FolkPatch | 115478 | 2026-12-19T16:42:56Z | [FolkPatch_115478_93ffffc9_on_main-release.apk](https://github.com/LyraVoid/FolkPatch/releases/download/115478/FolkPatch_115478_93ffffc9_on_main-release.apk) |
 | 3 | KernelSU | v3.3.2 | 2026-12-12T11:05:56Z | [KernelSU_v3.3.2_32767-release.apk](https://github.com/tiann/KernelSU/releases/download/v3.3.2/KernelSU_v3.3.2_32767-release.apk) |
 | 4 | KernelSU-KoWSU | N/A | N/A | [查看来源](https://github.com/deepongi-labs/KernelSU-KoWSU) |
 | 5 | KernelSU-Next | v3.4.2 | 2026-10-13T22:00:10Z | [KernelSU_Next_v3.4.2_33355-release.apk](https://github.com/KernelSU-Next/KernelSU-Next/releases/download/v3.4.2/KernelSU_Next_v3.4.2_33355-release.apk) |
@@ -65,17 +65,17 @@
 | 4 | sparkle | 1.26.11 | 2026-11-30T16:56:48Z | [前往下载](https://github.com/xishang0128/sparkle/releases/tag/1.26.11) |
 | 5 | AnyPortal | v0.6.31+105 | 2025-10-17T13:09:40Z | [前往下载](https://github.com/AnyPortal/AnyPortal/releases/tag/v0.6.31%2B105) |
 | 6 | ClashX.Meta | v1.4.48 | 2026-11-13T05:49:51Z | [前往下载](https://github.com/MetaCubeX/ClashX.Meta/releases/tag/v1.4.48) |
-| 7 | FlClash | v0.9.6 | 2026-12-15T10:39:25Z | [前往下载](https://github.com/chen08209/FlClash/releases/tag/v0.9.6) |
+| 7 | FlClash | v0.9.6 | 2026-12-15T10:39:25Z | [前往下载](https://github.com/concord-net/FlClash/releases/tag/v0.9.6) |
 | 8 | Clash Mi | v1.0.34.2003 | 2026-12-07T05:34:48Z | [前往下载](https://github.com/KaringX/clashmi/releases/tag/v1.0.34.2003) |
-| 9 | FlyClash | v0.3.7 | 2026-11-23T09:09:13Z | [前往下载](https://github.com/GtxFury/FlyClash/releases/tag/v0.3.7) |
+| 9 | FlyClash | v0.3.7 | 2026-11-23T09:09:13Z | [前往下载](https://github.com/Devi766/Diodos/releases/tag/v0.3.7) |
 | 10 | clash-rs | v0.12.0 | 2026-12-11T22:24:22Z | [前往下载](https://github.com/Watfaq/clash-rs/releases/tag/v0.12.0) |
 | 11 | GUI.for.Clash | v1.29.0 | 2026-11-10T14:13:07Z | [前往下载](https://github.com/GUI-for-Cores/GUI.for.Clash/releases/tag/v1.29.0) |
 | 12 | GUI.for.Singbox | v1.29.0 | 2026-11-10T14:28:10Z | [前往下载](https://github.com/GUI-for-Cores/GUI.for.SingBox/releases/tag/v1.29.0) |
 | 13 | singbox for windows | v2.5.0 | 2026-12-11T15:31:21Z | [前往下载](https://github.com/xinggaoya/sing-box-windows/releases/tag/v2.5.0) |
-| 14 | Pandora-Box | v1.0.26 | 2026-11-09T16:39:01Z | [前往下载](https://github.com/snakem982/Pandora-Box/releases/tag/v1.0.26) |
+| 14 | Pandora-Box | v1.0.27 | 2026-12-19T04:32:46Z | [前往下载](https://github.com/snakem982/Pandora-Box/releases/tag/v1.0.27) |
 | 15 | V2rayN | 7.25.6 | 2026-10-11T05:59:58Z | [前往下载](https://github.com/2dust/v2rayN/releases/tag/7.25.6) |
-| 16 | Throne | 1.4.6 | 2026-12-02T01:21:40Z | [前往下载](https://github.com/throneproj/Throne/releases/tag/1.4.6) |
-| 17 | netch | 2.2.0 | 2026-12-15T10:05:49Z | [前往下载](https://github.com/NetchX/Netch/releases/tag/2.2.0) |
+| 16 | Throne | 1.4.7 | 2026-12-17T04:05:17Z | [前往下载](https://github.com/throneproj/Throne/releases/tag/1.4.7) |
+| 17 | netch | 2.2.0 | 2026-12-15T10:05:49Z | [前往下载](https://github.com/netchx/netch/releases/tag/2.2.0) |
 | 18 | Hiddify | v5.9.15 | 2026-11-19T07:44:59Z | [前往下载](https://github.com/hiddify/hiddify-app/releases/tag/v5.9.15) |
 | 19 | ClashMetaForAndroid | v2.11.38 | 2026-12-12T09:38:44Z | [前往下载](https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/v2.11.38) |
 | 20 | V2rayNG | 2.3.15 | 2026-11-01T06:59:32Z | [前往下载](https://github.com/2dust/v2rayNG/releases/tag/2.3.15) |
@@ -83,7 +83,7 @@
 | 22 | V2rayU | v5.4.1 | 2026-11-08T13:26:18Z | [前往下载](https://github.com/yanue/V2rayU/releases/tag/v5.4.1) |
 | 23 | Karing | v1.2.28.3100 | 2026-12-13T10:06:37Z | [前往下载](https://github.com/KaringX/karing/releases/tag/v1.2.28.3100) |
 | 24 | Clash for Windows | N/A | N/A | [前往下载](https://purehub.app/detail.php?id=2) |
-| 25 | Sing-box | N/A | 2026-12-17T07:54:17+00:00 | [前往下载](https://sing-box.sagernet.org/) |
+| 25 | Sing-box | N/A | 2026-12-19T15:55:02+00:00 | [前往下载](https://sing-box.sagernet.org/) |
 | 26 | v2raytun | N/A | N/A | [前往下载](https://v2raytun.com/) |
 | 27 | Surfboard | N/A | N/A | [前往下载](https://manual.getsurfboard.com) |
 | 28 | Surge | N/A | 2026-12-14T02:41:34+00:00 | [前往下载](https://nssurge.com) |
