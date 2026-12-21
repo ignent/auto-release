@@ -8,12 +8,12 @@
 | 序号 | 软件名 | 版本 | 更新时间 | 下载链接 |
 | --- | --- | --- | --- | --- |
 | 1 | Breezy Weather | v6.2.3 | 2026-12-16T13:27:25Z | [breezy-weather-arm64-v8a-v6.2.3_standard.apk](https://github.com/breezy-weather/breezy-weather/releases/download/v6.2.3/breezy-weather-arm64-v8a-v6.2.3_standard.apk) |
-| 2 | FlClash | v0.9.6 | 2026-12-15T10:39:25Z | [FlClash-0.9.6-android-arm64.apk](https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-android-arm64.apk) |
+| 2 | FlClash | v0.9.7 | 2026-12-20T19:27:15Z | [FlClash-0.9.7-android-arm64.apk](https://github.com/concord-net/FlClash/releases/download/v0.9.7/FlClash-0.9.7-android-arm64.apk) |
 | 3 | 阅读 | 3.25 | 2024-08-16T04:49:21Z | [legado_app_3.25.apk](https://github.com/gedoor/legado/releases/download/3.25/legado_app_3.25.apk) |
 | 4 | StreamMusic | v1.3.9 | 2025-07-11T03:41:37Z | [musiver_1.3.9_arm64-v8a.apk](https://github.com/gitbobobo/StreamMusic/releases/download/v1.3.9/musiver_1.3.9_arm64-v8a.apk) |
 | 5 | LocalSend | v1.19.1 | 2026-12-12T13:22:09Z | [LocalSend-1.19.1-android-arm64v8.apk](https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-arm64v8.apk) |
 | 6 | PiliPlus | 2.2.1 | 2026-11-14T08:11:53Z | [PiliPlus_android_2.2.1-217fb54f5+5655_arm64-v8a.apk](https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_android_2.2.1-217fb54f5%2B5655_arm64-v8a.apk) |
-| 7 | ServerBox | v1.0.2129 | 2026-12-16T15:39:08Z | [ServerBox_v1.0.2129_arm64.apk](https://github.com/lollipopkit/ServerBox/releases/download/v1.0.2129/ServerBox_v1.0.2129_arm64.apk) |
+| 7 | ServerBox | v1.0.2155 | 2026-12-20T09:27:01Z | [ServerBox_v1.0.2155_arm64.apk](https://github.com/lollipopkit/ServerBox/releases/download/v1.0.2155/ServerBox_v1.0.2155_arm64.apk) |
 | 8 | Salt Player | 12.9.0 | 2026-12-10T05:53:36Z | [12.9.0-2026121004-official-arm64-v8a.apk](https://github.com/Moriafly/SaltPlayerSource/releases/download/12.9.0/12.9.0-2026121004-official-arm64-v8a.apk) |
 | 9 | NewPipe | v0.29.3 | 2026-11-10T09:52:10Z | [NewPipe_v0.29.3.apk](https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.3/NewPipe_v0.29.3.apk) |
 | 10 | AntennaPod | 3.13.0 | 2026-11-25 | [de.danoeh.antennapod_3130095.apk](https://f-droid.org/repo/de.danoeh.antennapod_3130095.apk) |
@@ -24,7 +24,7 @@
 | 15 | Thunderbird Mobile | K9MAIL_26_1 | 2026-12-14T16:41:16Z | [k9mail-26.1.apk](https://github.com/thunderbird/thunderbird-android/releases/download/K9MAIL_26_1/k9mail-26.1.apk) |
 | 16 | Via | via-release-cn | 2026-12-14T12:57:29+00:00 | [via-release-cn.apk](https://res.viayoo.com/v1/via-release-cn.apk) |
 | 17 | Droid-ify | v0.7.8 | 2026-09-12T18:59:36Z | [app-release.apk](https://github.com/Droid-ify/client/releases/download/v0.7.8/app-release.apk) |
-| 18 | MT管理器 | v2.26.12 | 2026-12-03 | [MT2.26.12-target28.apk](https://pan.mt2.cn/apk/26120347/target28) |
+| 18 | MT管理器 | v2.26.13 | 2026-12-20 | [MT2.26.13-target28.apk](https://pan.mt2.cn/apk/26122081/target28) |
 <!-- APK_TABLE_END -->
 
 ### 模块下载
@@ -61,11 +61,11 @@
 | --- | --- | --- | --- | --- |
 | 1 | Clash-verge-rev | v2.6.0 | 2026-12-15T10:03:04Z | [前往下载](https://github.com/clash-verge-rev/clash-verge-rev/releases/tag/v2.6.0) |
 | 2 | Clash-nyanpasu | v2.0.1 | 2026-10-31T07:45:15Z | [前往下载](https://github.com/libnyanpasu/clash-nyanpasu/releases/tag/v2.0.1) |
-| 3 | clash-party | v2.0.5 | 2026-11-20T04:09:45Z | [前往下载](https://github.com/mihomo-party-org/clash-party/releases/tag/v2.0.5) |
+| 3 | clash-party | v2.0.6 | 2026-12-20T08:49:58Z | [前往下载](https://github.com/mihomo-party-org/clash-party/releases/tag/v2.0.6) |
 | 4 | sparkle | 1.26.11 | 2026-11-30T16:56:48Z | [前往下载](https://github.com/xishang0128/sparkle/releases/tag/1.26.11) |
 | 5 | AnyPortal | v0.6.31+105 | 2025-10-17T13:09:40Z | [前往下载](https://github.com/AnyPortal/AnyPortal/releases/tag/v0.6.31%2B105) |
 | 6 | ClashX.Meta | v1.4.48 | 2026-11-13T05:49:51Z | [前往下载](https://github.com/MetaCubeX/ClashX.Meta/releases/tag/v1.4.48) |
-| 7 | FlClash | v0.9.6 | 2026-12-15T10:39:25Z | [前往下载](https://github.com/concord-net/FlClash/releases/tag/v0.9.6) |
+| 7 | FlClash | v0.9.7 | 2026-12-20T19:27:15Z | [前往下载](https://github.com/concord-net/FlClash/releases/tag/v0.9.7) |
 | 8 | Clash Mi | v1.0.34.2003 | 2026-12-07T05:34:48Z | [前往下载](https://github.com/KaringX/clashmi/releases/tag/v1.0.34.2003) |
 | 9 | FlyClash | v0.3.7 | 2026-11-23T09:09:13Z | [前往下载](https://github.com/Devi766/Diodos/releases/tag/v0.3.7) |
 | 10 | clash-rs | v0.12.0 | 2026-12-11T22:24:22Z | [前往下载](https://github.com/Watfaq/clash-rs/releases/tag/v0.12.0) |
@@ -103,5 +103,5 @@
 | 42 | V2Box | 10.2.1 | 2026-11-30T20:10:57Z | [前往下载](https://apps.apple.com/us/app/v2box-v2ray-client/id6446814690?uo=4) |
 | 43 | Passwall | 26.12.13-1 | 2026-12-13T15:22:28Z | [前往下载](https://github.com/Openwrt-Passwall/openwrt-passwall/releases/tag/26.12.13-1) |
 | 44 | OpenClash | v0.48.002 | 2026-10-12T03:40:07Z | [前往下载](https://github.com/vernesong/OpenClash/releases/tag/v0.48.002) |
-| 45 | homeproxy | fadaa67 | 2026-10-02T07:58:18Z | [前往下载](https://github.com/immortalwrt/homeproxy/releases/tag/fadaa67) |
+| 45 | homeproxy | fadaa67 | 2026-10-02T07:58:18Z | [前往下载](https://github.com/immortalwrt/homeproxy/commit/fadaa676104f59ff6ace480a780a258d846d0aec) |
 <!-- PROXY_CLIENT_TABLE_END -->
