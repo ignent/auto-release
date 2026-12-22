@@ -14,12 +14,12 @@
 | 5 | LocalSend | v1.19.1 | 2026-12-12T13:22:09Z | [LocalSend-1.19.1-android-arm64v8.apk](https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-arm64v8.apk) |
 | 6 | PiliPlus | 2.2.1 | 2026-11-14T08:11:53Z | [PiliPlus_android_2.2.1-217fb54f5+5655_arm64-v8a.apk](https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_android_2.2.1-217fb54f5%2B5655_arm64-v8a.apk) |
 | 7 | ServerBox | v1.0.2155 | 2026-12-20T09:27:01Z | [ServerBox_v1.0.2155_arm64.apk](https://github.com/lollipopkit/ServerBox/releases/download/v1.0.2155/ServerBox_v1.0.2155_arm64.apk) |
-| 8 | Salt Player | 12.9.0 | 2026-12-10T05:53:36Z | [12.9.0-2026121004-official-arm64-v8a.apk](https://github.com/Moriafly/SaltPlayerSource/releases/download/12.9.0/12.9.0-2026121004-official-arm64-v8a.apk) |
+| 8 | Salt Player | 13.0.0 | 2026-12-22T04:59:08Z | [13.0.0-2026122201-official-arm64-v8a.apk](https://github.com/Moriafly/SaltPlayerSource/releases/download/13.0.0/13.0.0-2026122201-official-arm64-v8a.apk) |
 | 9 | NewPipe | v0.29.3 | 2026-11-10T09:52:10Z | [NewPipe_v0.29.3.apk](https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.3/NewPipe_v0.29.3.apk) |
 | 10 | AntennaPod | 3.13.0 | 2026-11-25 | [de.danoeh.antennapod_3130095.apk](https://f-droid.org/repo/de.danoeh.antennapod_3130095.apk) |
 | 11 | ONLYOFFICE Documents | 10.0.5 | 2026-12-17T14:12:13+00:00 | [onlyoffice-documents.apk](https://download.onlyoffice.com/install/mobile/android/onlyoffice-documents.apk) |
 | 12 | InstallerX-Revived | 26.09 | 2026-09-30T05:04:25Z | [InstallerX-Revived-online-26.09.apk](https://github.com/wxxsfxyzm/InstallerX-Revived/releases/download/26.09/InstallerX-Revived-online-26.09.apk) |
-| 13 | Kazumi | 2.5.0 | 2026-12-13T11:51:25Z | [Kazumi_android_2.5.0.apk](https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_android_2.5.0.apk) |
+| 13 | Kazumi | 2.5.1 | 2026-12-21T12:39:03Z | [Kazumi_android_2.5.1.apk](https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_android_2.5.1.apk) |
 | 14 | Droidspaces | v7.6.0 | 2026-12-16T09:11:54Z | [Droidspaces-universal-v7.6.0.apk](https://github.com/ravindu644/Droidspaces-OSS/releases/download/v7.6.0/Droidspaces-universal-v7.6.0.apk) |
 | 15 | Thunderbird Mobile | K9MAIL_26_1 | 2026-12-14T16:41:16Z | [k9mail-26.1.apk](https://github.com/thunderbird/thunderbird-android/releases/download/K9MAIL_26_1/k9mail-26.1.apk) |
 | 16 | Via | via-release-cn | 2026-12-14T12:57:29+00:00 | [via-release-cn.apk](https://res.viayoo.com/v1/via-release-cn.apk) |
@@ -89,7 +89,7 @@
 | 28 | Surge | N/A | 2026-12-14T02:41:34+00:00 | [前往下载](https://nssurge.com) |
 | 29 | Shadowrocket | 2.2.93 | 2026-10-29T03:15:39Z | [前往下载](https://apps.apple.com/ae/app/shadowrocket/id932747118?uo=4) |
 | 30 | Egern | 2.22.0 | 2026-12-11T22:45:20Z | [前往下载](https://apps.apple.com/us/app/egern/id1616105820?uo=4) |
-| 31 | Stash | 5.1.0 | 2026-12-11T14:37:55Z | [前往下载](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349?uo=4) |
+| 31 | Stash | 5.1.1 | 2026-12-21T06:21:21Z | [前往下载](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349?uo=4) |
 | 32 | QuantumultX | 1.9.1 | 2026-12-11T02:19:04Z | [前往下载](https://apps.apple.com/us/app/quantumult-x/id1443988620?uo=4) |
 | 33 | Loon | 3.5.4 | 2026-12-10T09:06:00Z | [前往下载](https://apps.apple.com/in/app/loon/id1373567447?uo=4) |
 | 34 | LanceX | 2.3.57 | 2026-06-04T09:30:39Z | [前往下载](https://apps.apple.com/us/app/lancex/id1536754048) |
