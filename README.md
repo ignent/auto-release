@@ -75,7 +75,7 @@
 | 14 | Pandora-Box | v1.0.27 | 2026-12-19T04:32:46Z | [前往下载](https://github.com/snakem982/Pandora-Box/releases/tag/v1.0.27) |
 | 15 | V2rayN | 7.25.6 | 2026-10-11T05:59:58Z | [前往下载](https://github.com/2dust/v2rayN/releases/tag/7.25.6) |
 | 16 | Throne | 1.4.7 | 2026-12-17T04:05:17Z | [前往下载](https://github.com/throneproj/Throne/releases/tag/1.4.7) |
-| 17 | netch | 2.2.0 | 2026-12-15T10:05:49Z | [前往下载](https://github.com/netchx/netch/releases/tag/2.2.0) |
+| 17 | netch | 2.2.0 | 2026-12-15T10:05:49Z | [前往下载](https://github.com/NetchX/Netch/releases/tag/2.2.0) |
 | 18 | Hiddify | v5.9.15 | 2026-11-19T07:44:59Z | [前往下载](https://github.com/hiddify/hiddify-app/releases/tag/v5.9.15) |
 | 19 | ClashMetaForAndroid | v2.11.38 | 2026-12-12T09:38:44Z | [前往下载](https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/v2.11.38) |
 | 20 | V2rayNG | 2.3.15 | 2026-11-01T06:59:32Z | [前往下载](https://github.com/2dust/v2rayNG/releases/tag/2.3.15) |
@@ -86,7 +86,7 @@
 | 25 | Sing-box | N/A | 2026-12-19T15:55:02+00:00 | [前往下载](https://sing-box.sagernet.org/) |
 | 26 | v2raytun | N/A | N/A | [前往下载](https://v2raytun.com/) |
 | 27 | Surfboard | N/A | N/A | [前往下载](https://manual.getsurfboard.com) |
-| 28 | Surge | N/A | 2026-12-14T02:41:34+00:00 | [前往下载](https://nssurge.com) |
+| 28 | Surge | N/A | 2026-12-23T03:08:58+00:00 | [前往下载](https://nssurge.com) |
 | 29 | Shadowrocket | 2.2.93 | 2026-10-29T03:15:39Z | [前往下载](https://apps.apple.com/ae/app/shadowrocket/id932747118?uo=4) |
 | 30 | Egern | 2.22.0 | 2026-12-11T22:45:20Z | [前往下载](https://apps.apple.com/us/app/egern/id1616105820?uo=4) |
 | 31 | Stash | 5.1.1 | 2026-12-21T06:21:21Z | [前往下载](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349?uo=4) |
@@ -103,5 +103,5 @@
 | 42 | V2Box | 10.2.1 | 2026-11-30T20:10:57Z | [前往下载](https://apps.apple.com/us/app/v2box-v2ray-client/id6446814690?uo=4) |
 | 43 | Passwall | 26.12.13-1 | 2026-12-13T15:22:28Z | [前往下载](https://github.com/Openwrt-Passwall/openwrt-passwall/releases/tag/26.12.13-1) |
 | 44 | OpenClash | v0.48.002 | 2026-10-12T03:40:07Z | [前往下载](https://github.com/vernesong/OpenClash/releases/tag/v0.48.002) |
-| 45 | homeproxy | fadaa67 | 2026-10-02T07:58:18Z | [前往下载](https://github.com/immortalwrt/homeproxy/commit/fadaa676104f59ff6ace480a780a258d846d0aec) |
+| 45 | homeproxy | fadaa67 | 2026-10-02T07:58:18Z | [前往下载](https://github.com/immortalwrt/homeproxy/releases/tag/fadaa67) |
 <!-- PROXY_CLIENT_TABLE_END -->
