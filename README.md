@@ -13,7 +13,7 @@
 | 4 | StreamMusic | v1.3.9 | 2025-07-11T03:41:37Z | [musiver_1.3.9_arm64-v8a.apk](https://github.com/gitbobobo/StreamMusic/releases/download/v1.3.9/musiver_1.3.9_arm64-v8a.apk) |
 | 5 | LocalSend | v1.19.1 | 2026-12-12T13:22:09Z | [LocalSend-1.19.1-android-arm64v8.apk](https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-arm64v8.apk) |
 | 6 | PiliPlus | 2.2.1 | 2026-11-14T08:11:53Z | [PiliPlus_android_2.2.1-217fb54f5+5655_arm64-v8a.apk](https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_android_2.2.1-217fb54f5%2B5655_arm64-v8a.apk) |
-| 7 | ServerBox | v1.0.2155 | 2026-12-20T09:27:01Z | [ServerBox_v1.0.2155_arm64.apk](https://github.com/lollipopkit/ServerBox/releases/download/v1.0.2155/ServerBox_v1.0.2155_arm64.apk) |
+| 7 | ServerBox | v1.0.2205 | 2026-12-23T16:14:14Z | [ServerBox_v1.0.2205_arm64.apk](https://github.com/lollipopkit/ServerBox/releases/download/v1.0.2205/ServerBox_v1.0.2205_arm64.apk) |
 | 8 | Salt Player | 13.0.0 | 2026-12-22T04:59:08Z | [13.0.0-2026122201-official-arm64-v8a.apk](https://github.com/Moriafly/SaltPlayerSource/releases/download/13.0.0/13.0.0-2026122201-official-arm64-v8a.apk) |
 | 9 | NewPipe | v0.29.3 | 2026-11-10T09:52:10Z | [NewPipe_v0.29.3.apk](https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.3/NewPipe_v0.29.3.apk) |
 | 10 | AntennaPod | 3.13.0 | 2026-11-25 | [de.danoeh.antennapod_3130095.apk](https://f-droid.org/repo/de.danoeh.antennapod_3130095.apk) |
@@ -65,9 +65,9 @@
 | 4 | sparkle | 1.26.11 | 2026-11-30T16:56:48Z | [前往下载](https://github.com/xishang0128/sparkle/releases/tag/1.26.11) |
 | 5 | AnyPortal | v0.6.31+105 | 2025-10-17T13:09:40Z | [前往下载](https://github.com/AnyPortal/AnyPortal/releases/tag/v0.6.31%2B105) |
 | 6 | ClashX.Meta | v1.4.48 | 2026-11-13T05:49:51Z | [前往下载](https://github.com/MetaCubeX/ClashX.Meta/releases/tag/v1.4.48) |
-| 7 | FlClash | v0.9.7 | 2026-12-20T19:27:15Z | [前往下载](https://github.com/concord-net/FlClash/releases/tag/v0.9.7) |
+| 7 | FlClash | v0.9.7 | 2026-12-20T19:27:15Z | [前往下载](https://github.com/chen08209/FlClash/releases/tag/v0.9.7) |
 | 8 | Clash Mi | v1.0.34.2003 | 2026-12-07T05:34:48Z | [前往下载](https://github.com/KaringX/clashmi/releases/tag/v1.0.34.2003) |
-| 9 | FlyClash | v0.3.7 | 2026-11-23T09:09:13Z | [前往下载](https://github.com/Devi766/Diodos/releases/tag/v0.3.7) |
+| 9 | FlyClash | v0.3.7 | 2026-11-23T09:09:13Z | [前往下载](https://github.com/GtxFury/FlyClash/releases/tag/v0.3.7) |
 | 10 | clash-rs | v0.12.0 | 2026-12-11T22:24:22Z | [前往下载](https://github.com/Watfaq/clash-rs/releases/tag/v0.12.0) |
 | 11 | GUI.for.Clash | v1.29.0 | 2026-11-10T14:13:07Z | [前往下载](https://github.com/GUI-for-Cores/GUI.for.Clash/releases/tag/v1.29.0) |
 | 12 | GUI.for.Singbox | v1.29.0 | 2026-11-10T14:28:10Z | [前往下载](https://github.com/GUI-for-Cores/GUI.for.SingBox/releases/tag/v1.29.0) |
@@ -83,11 +83,11 @@
 | 22 | V2rayU | v5.4.1 | 2026-11-08T13:26:18Z | [前往下载](https://github.com/yanue/V2rayU/releases/tag/v5.4.1) |
 | 23 | Karing | v1.2.28.3100 | 2026-12-13T10:06:37Z | [前往下载](https://github.com/KaringX/karing/releases/tag/v1.2.28.3100) |
 | 24 | Clash for Windows | N/A | N/A | [前往下载](https://purehub.app/detail.php?id=2) |
-| 25 | Sing-box | N/A | 2026-12-19T15:55:02+00:00 | [前往下载](https://sing-box.sagernet.org/) |
+| 25 | Sing-box | N/A | 2026-12-23T10:07:04+00:00 | [前往下载](https://sing-box.sagernet.org/) |
 | 26 | v2raytun | N/A | N/A | [前往下载](https://v2raytun.com/) |
 | 27 | Surfboard | N/A | N/A | [前往下载](https://manual.getsurfboard.com) |
-| 28 | Surge | N/A | 2026-12-23T03:08:58+00:00 | [前往下载](https://nssurge.com) |
-| 29 | Shadowrocket | 2.2.93 | 2026-10-29T03:15:39Z | [前往下载](https://apps.apple.com/ae/app/shadowrocket/id932747118?uo=4) |
+| 28 | Surge | N/A | 2026-12-23T11:36:43+00:00 | [前往下载](https://nssurge.com) |
+| 29 | Shadowrocket | 2.2.94 | 2026-12-22T09:12:52Z | [前往下载](https://apps.apple.com/ae/app/shadowrocket/id932747118?uo=4) |
 | 30 | Egern | 2.22.0 | 2026-12-11T22:45:20Z | [前往下载](https://apps.apple.com/us/app/egern/id1616105820?uo=4) |
 | 31 | Stash | 5.1.1 | 2026-12-21T06:21:21Z | [前往下载](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349?uo=4) |
 | 32 | QuantumultX | 1.9.1 | 2026-12-11T02:19:04Z | [前往下载](https://apps.apple.com/us/app/quantumult-x/id1443988620?uo=4) |
