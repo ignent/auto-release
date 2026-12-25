@@ -83,7 +83,7 @@
 | 22 | V2rayU | v5.4.1 | 2026-11-08T13:26:18Z | [前往下载](https://github.com/yanue/V2rayU/releases/tag/v5.4.1) |
 | 23 | Karing | v1.2.28.3100 | 2026-12-13T10:06:37Z | [前往下载](https://github.com/KaringX/karing/releases/tag/v1.2.28.3100) |
 | 24 | Clash for Windows | N/A | N/A | [前往下载](https://purehub.app/detail.php?id=2) |
-| 25 | Sing-box | N/A | 2026-12-23T10:07:04+00:00 | [前往下载](https://sing-box.sagernet.org/) |
+| 25 | Sing-box | N/A | 2026-12-24T10:38:51+00:00 | [前往下载](https://sing-box.sagernet.org/) |
 | 26 | v2raytun | N/A | N/A | [前往下载](https://v2raytun.com/) |
 | 27 | Surfboard | N/A | N/A | [前往下载](https://manual.getsurfboard.com) |
 | 28 | Surge | N/A | 2026-12-23T11:36:43+00:00 | [前往下载](https://nssurge.com) |
@@ -91,7 +91,7 @@
 | 30 | Egern | 2.22.0 | 2026-12-11T22:45:20Z | [前往下载](https://apps.apple.com/us/app/egern/id1616105820?uo=4) |
 | 31 | Stash | 5.1.1 | 2026-12-21T06:21:21Z | [前往下载](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349?uo=4) |
 | 32 | QuantumultX | 1.9.1 | 2026-12-11T02:19:04Z | [前往下载](https://apps.apple.com/us/app/quantumult-x/id1443988620?uo=4) |
-| 33 | Loon | 3.5.4 | 2026-12-10T09:06:00Z | [前往下载](https://apps.apple.com/in/app/loon/id1373567447?uo=4) |
+| 33 | Loon | 3.5.5 | 2026-12-24T09:15:07Z | [前往下载](https://apps.apple.com/in/app/loon/id1373567447?uo=4) |
 | 34 | LanceX | 2.3.57 | 2026-06-04T09:30:39Z | [前往下载](https://apps.apple.com/us/app/lancex/id1536754048) |
 | 35 | Pharos Pro | 1.8.9 | 2026-12-11T22:44:19Z | [前往下载](https://apps.apple.com/us/app/pharos-pro/id1456610173?uo=4) |
 | 36 | strisand | 1.7.1 | 2026-11-11T08:42:42Z | [前往下载](https://apps.apple.com/us/app/streisand/id6450534064?uo=4) |
