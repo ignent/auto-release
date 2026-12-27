@@ -12,7 +12,7 @@
 | 3 | 阅读 | 3.25 | 2024-08-16T04:49:21Z | [legado_app_3.25.apk](https://github.com/gedoor/legado/releases/download/3.25/legado_app_3.25.apk) |
 | 4 | StreamMusic | v1.3.9 | 2025-07-11T03:41:37Z | [musiver_1.3.9_arm64-v8a.apk](https://github.com/gitbobobo/StreamMusic/releases/download/v1.3.9/musiver_1.3.9_arm64-v8a.apk) |
 | 5 | LocalSend | v1.19.1 | 2026-12-12T13:22:09Z | [LocalSend-1.19.1-android-arm64v8.apk](https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-arm64v8.apk) |
-| 6 | PiliPlus | 2.2.1 | 2026-11-14T08:11:53Z | [PiliPlus_android_2.2.1-217fb54f5+5655_arm64-v8a.apk](https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_android_2.2.1-217fb54f5%2B5655_arm64-v8a.apk) |
+| 6 | PiliPlus | 2.2.2-pre | 2026-12-26T10:43:06Z | [PiliPlus_android_2.2.2-531510cc8+5717_arm64-v8a.apk](https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre/PiliPlus_android_2.2.2-531510cc8%2B5717_arm64-v8a.apk) |
 | 7 | ServerBox | v1.0.2209 | 2026-12-24T06:39:16Z | [ServerBox_v1.0.2209_arm64.apk](https://github.com/lollipopkit/ServerBox/releases/download/v1.0.2209/ServerBox_v1.0.2209_arm64.apk) |
 | 8 | Salt Player | 13.1.0 | 2026-12-24T14:23:11Z | [13.1.0-2026122401-official-arm64-v8a.apk](https://github.com/Moriafly/SaltPlayerSource/releases/download/13.1.0/13.1.0-2026122401-official-arm64-v8a.apk) |
 | 9 | NewPipe | v0.29.3 | 2026-11-10T09:52:10Z | [NewPipe_v0.29.3.apk](https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.3/NewPipe_v0.29.3.apk) |
@@ -23,7 +23,7 @@
 | 14 | Droidspaces | v7.6.0 | 2026-12-16T09:11:54Z | [Droidspaces-universal-v7.6.0.apk](https://github.com/ravindu644/Droidspaces-OSS/releases/download/v7.6.0/Droidspaces-universal-v7.6.0.apk) |
 | 15 | Thunderbird Mobile | K9MAIL_26_1 | 2026-12-14T16:41:16Z | [k9mail-26.1.apk](https://github.com/thunderbird/thunderbird-android/releases/download/K9MAIL_26_1/k9mail-26.1.apk) |
 | 16 | Via | via-release-cn | 2026-12-14T12:57:29+00:00 | [via-release-cn.apk](https://res.viayoo.com/v1/via-release-cn.apk) |
-| 17 | Droid-ify | v0.7.8 | 2026-09-12T18:59:36Z | [app-release.apk](https://github.com/Droid-ify/client/releases/download/v0.7.8/app-release.apk) |
+| 17 | Droid-ify | v0.7.9 | 2026-12-26T06:19:24Z | [app-release.apk](https://github.com/Droid-ify/client/releases/download/v0.7.9/app-release.apk) |
 | 18 | MT管理器 | v2.26.13 | 2026-12-20 | [MT2.26.13-target28.apk](https://pan.mt2.cn/apk/26122081/target28) |
 <!-- APK_TABLE_END -->
 
@@ -43,7 +43,7 @@
 | 9 | Hybrid Mount | v6.3.0 | 2026-12-23T23:51:16Z | [Hybrid-Mount-6.3.0-2209.zip](https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v6.3.0/Hybrid-Mount-6.3.0-2209.zip) |
 | 10 | meta-overlayfs | v1.3.1 | 2025-12-02T12:57:14Z | [meta-overlayfs-13100-1.3.1.zip](https://github.com/KernelSU-Modules-Repo/meta-overlayfs/releases/download/v1.3.1/meta-overlayfs-13100-1.3.1.zip) |
 | 11 | meta-mm | v1.0.1-sprout | 2026-01-11T11:02:55Z | [meta-magic_mount-v1.0.1-sprout-release.zip](https://github.com/KernelSU-Modules-Repo/meta-mm/releases/download/v1.0.1-sprout/meta-magic_mount-v1.0.1-sprout-release.zip) |
-| 12 | magic_mount-rs | v4.2.1 | 2026-12-12T13:56:07Z | [magic_mount_rs-4.2.1-999-arm64.zip](https://github.com/Tools-cx-app/meta-magic_mount-rs/releases/download/v4.2.1/magic_mount_rs-4.2.1-999-arm64.zip) |
+| 12 | magic_mount-rs | v4.3.1 | 2026-12-26T13:08:23Z | [magic_mount_rs-4.3.1-1017-arm64.zip](https://github.com/Tools-cx-app/meta-magic_mount-rs/releases/download/v4.3.1/magic_mount_rs-4.3.1-1017-arm64.zip) |
 | 13 | SukiSU Ultra | v3.0.0 | 2026-11-15T17:07:46Z | [SukiSU_Nova_v3.0.0_35000-arm64-v8a-release.apk](https://github.com/SukiSU-Nova/SukiSU-Nova/releases/download/v3.0.0/SukiSU_Nova_v3.0.0_35000-arm64-v8a-release.apk) |
 | 14 | ReSukiSU Manager Nightly | nightly | 2026-10-03T19:59:19+00:00 | [Manager-release.zip](https://nightly.link/ReSukiSU/ReSukiSU/workflows/build-manager/main/Manager-release.zip) |
 | 15 | Tricky Addon Enhanced | v5.53.1 | 2026-05-01T16:33:06Z | [TA_enhanced-v5.53.1.zip](https://github.com/Enginex0/tricky-addon-enhanced/releases/download/v5.53.1/TA_enhanced-v5.53.1.zip) |
@@ -103,5 +103,5 @@
 | 42 | V2Box | 10.2.1 | 2026-11-30T20:10:57Z | [前往下载](https://apps.apple.com/us/app/v2box-v2ray-client/id6446814690?uo=4) |
 | 43 | Passwall | 26.12.13-1 | 2026-12-13T15:22:28Z | [前往下载](https://github.com/Openwrt-Passwall/openwrt-passwall/releases/tag/26.12.13-1) |
 | 44 | OpenClash | v0.48.002 | 2026-10-12T03:40:07Z | [前往下载](https://github.com/vernesong/OpenClash/releases/tag/v0.48.002) |
-| 45 | homeproxy | fadaa67 | 2026-10-02T07:58:18Z | [前往下载](https://github.com/immortalwrt/homeproxy/commit/fadaa676104f59ff6ace480a780a258d846d0aec) |
+| 45 | homeproxy | fadaa67 | 2026-10-02T07:58:18Z | [前往下载](https://github.com/immortalwrt/homeproxy/releases/tag/fadaa67) |
 <!-- PROXY_CLIENT_TABLE_END -->
