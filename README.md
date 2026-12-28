@@ -12,7 +12,7 @@
 | 3 | 阅读 | 3.25 | 2024-08-16T04:49:21Z | [legado_app_3.25.apk](https://github.com/gedoor/legado/releases/download/3.25/legado_app_3.25.apk) |
 | 4 | StreamMusic | v1.3.9 | 2025-07-11T03:41:37Z | [musiver_1.3.9_arm64-v8a.apk](https://github.com/gitbobobo/StreamMusic/releases/download/v1.3.9/musiver_1.3.9_arm64-v8a.apk) |
 | 5 | LocalSend | v1.19.1 | 2026-12-12T13:22:09Z | [LocalSend-1.19.1-android-arm64v8.apk](https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-arm64v8.apk) |
-| 6 | PiliPlus | 2.2.2-pre | 2026-12-26T10:43:06Z | [PiliPlus_android_2.2.2-531510cc8+5717_arm64-v8a.apk](https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre/PiliPlus_android_2.2.2-531510cc8%2B5717_arm64-v8a.apk) |
+| 6 | PiliPlus | 2.2.2-pre2 | 2026-12-27T13:25:45Z | [PiliPlus_android_2.2.2-20f6f0228+5726_arm64-v8a.apk](https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre2/PiliPlus_android_2.2.2-20f6f0228%2B5726_arm64-v8a.apk) |
 | 7 | ServerBox | v1.0.2209 | 2026-12-24T06:39:16Z | [ServerBox_v1.0.2209_arm64.apk](https://github.com/lollipopkit/ServerBox/releases/download/v1.0.2209/ServerBox_v1.0.2209_arm64.apk) |
 | 8 | Salt Player | 13.1.0 | 2026-12-24T14:23:11Z | [13.1.0-2026122401-official-arm64-v8a.apk](https://github.com/Moriafly/SaltPlayerSource/releases/download/13.1.0/13.1.0-2026122401-official-arm64-v8a.apk) |
 | 9 | NewPipe | v0.29.3 | 2026-11-10T09:52:10Z | [NewPipe_v0.29.3.apk](https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.3/NewPipe_v0.29.3.apk) |
@@ -83,7 +83,7 @@
 | 22 | V2rayU | v5.4.2 | 2026-12-22T16:16:49Z | [前往下载](https://github.com/yanue/V2rayU/releases/tag/v5.4.2) |
 | 23 | Karing | v1.2.29.3212 | 2026-12-24T10:20:18Z | [前往下载](https://github.com/KaringX/karing/releases/tag/v1.2.29.3212) |
 | 24 | Clash for Windows | N/A | N/A | [前往下载](https://purehub.app/detail.php?id=2) |
-| 25 | Sing-box | N/A | 2026-12-24T10:38:51+00:00 | [前往下载](https://sing-box.sagernet.org/) |
+| 25 | Sing-box | N/A | 2026-12-24T10:38:55+00:00 | [前往下载](https://sing-box.sagernet.org/) |
 | 26 | v2raytun | N/A | N/A | [前往下载](https://v2raytun.com/) |
 | 27 | Surfboard | N/A | N/A | [前往下载](https://manual.getsurfboard.com) |
 | 28 | Surge | N/A | 2026-12-23T11:36:43+00:00 | [前往下载](https://nssurge.com) |
@@ -95,13 +95,13 @@
 | 34 | LanceX | 2.3.57 | 2026-06-04T09:30:39Z | [前往下载](https://apps.apple.com/us/app/lancex/id1536754048) |
 | 35 | Pharos Pro | 1.8.9 | 2026-12-11T22:44:19Z | [前往下载](https://apps.apple.com/us/app/pharos-pro/id1456610173?uo=4) |
 | 36 | strisand | 1.7.1 | 2026-11-11T08:42:42Z | [前往下载](https://apps.apple.com/us/app/streisand/id6450534064?uo=4) |
-| 37 | Potatso | 3.6.0 | 2026-12-14T20:33:45Z | [前往下载](https://apps.apple.com/us/app/potatso/id1239860606?uo=4) |
+| 37 | Potatso | 3.6.1 | 2026-12-27T16:02:31Z | [前往下载](https://apps.apple.com/us/app/potatso/id1239860606?uo=4) |
 | 38 | kitsunebi | 2.3.6 | 2020-01-17T18:34:45Z | [前往下载](https://apps.apple.com/us/app/kitsunebi-proxy-utility/id1446584073?uo=4) |
 | 39 | oneclick | 2.5.0 | 2022-01-22T01:52:36Z | [前往下载](https://apps.apple.com/us/app/oneclick-safe-easy-fast/id1545555197?uo=4) |
 | 40 | Spectre | 2.0.7 | 2026-09-14T08:59:04Z | [前往下载](https://apps.apple.com/us/app/spectre-vpn/id1508712998?uo=4) |
 | 41 | vproxy | N/A | N/A | [前往下载](https://vx.5vnetwork.com/zh) |
 | 42 | V2Box | 10.2.1 | 2026-11-30T20:10:57Z | [前往下载](https://apps.apple.com/us/app/v2box-v2ray-client/id6446814690?uo=4) |
-| 43 | Passwall | 26.12.13-1 | 2026-12-13T15:22:28Z | [前往下载](https://github.com/Openwrt-Passwall/openwrt-passwall/releases/tag/26.12.13-1) |
+| 43 | Passwall | 26.12.26-1 | 2026-12-26T08:29:30Z | [前往下载](https://github.com/Openwrt-Passwall/openwrt-passwall/releases/tag/26.12.26-1) |
 | 44 | OpenClash | v0.48.002 | 2026-10-12T03:40:07Z | [前往下载](https://github.com/vernesong/OpenClash/releases/tag/v0.48.002) |
-| 45 | homeproxy | fadaa67 | 2026-10-02T07:58:18Z | [前往下载](https://github.com/immortalwrt/homeproxy/releases/tag/fadaa67) |
+| 45 | homeproxy | fadaa67 | 2026-10-02T07:58:18Z | [前往下载](https://github.com/immortalwrt/homeproxy/commit/fadaa676104f59ff6ace480a780a258d846d0aec) |
 <!-- PROXY_CLIENT_TABLE_END -->
