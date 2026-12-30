@@ -51,7 +51,7 @@
 | 17 | PlayIntegrityFix | v4.10-inject-s | 2026-12-16T05:57:44Z | [PlayIntegrityFix_v4.10-inject-s.zip](https://github.com/KOWX712/PlayIntegrityFix/releases/download/v4.10-inject-s/PlayIntegrityFix_v4.10-inject-s.zip) |
 | 18 | mountify | 205 | 2026-10-15T06:39:30Z | [mountify.zip](https://github.com/backslashxx/mountify/releases/download/205/mountify.zip) |
 | 19 | LSPosed | v2.0.4-7741 | 2026-06-01T16:16:20+00:00 | [查看来源](https://t.me/LSPosed/317) |
-| 20 | Zygisk Next | v1.5.3 | 2026-11-07T16:32:11Z | [Zygisk-Next-1.5.3-880-22a1bf5-release.zip](https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.5.3/Zygisk-Next-1.5.3-880-22a1bf5-release.zip) |
+| 20 | Zygisk Next | v1.5.4 | 2026-12-29T10:26:31Z | [Zygisk-Next-1.5.4-905-8e766fa-release.zip](https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.5.4/Zygisk-Next-1.5.4-905-8e766fa-release.zip) |
 <!-- MODULE_TABLE_END -->
 
 ## Proxy Tools
@@ -69,13 +69,13 @@
 | 8 | Clash Mi | v1.0.35.3002 | 2026-12-23T04:18:18Z | [前往下载](https://github.com/KaringX/clashmi/releases/tag/v1.0.35.3002) |
 | 9 | FlyClash | v0.3.7 | 2026-11-23T09:09:13Z | [前往下载](https://github.com/Devi766/Diodos/releases/tag/v0.3.7) |
 | 10 | clash-rs | v0.12.0 | 2026-12-11T22:24:22Z | [前往下载](https://github.com/Watfaq/clash-rs/releases/tag/v0.12.0) |
-| 11 | GUI.for.Clash | v1.30.0 | 2026-12-25T15:13:11Z | [前往下载](https://github.com/GUI-for-Cores/GUI.for.Clash/releases/tag/v1.30.0) |
-| 12 | GUI.for.Singbox | v1.30.0 | 2026-12-25T15:13:24Z | [前往下载](https://github.com/GUI-for-Cores/GUI.for.SingBox/releases/tag/v1.30.0) |
+| 11 | GUI.for.Clash | v2.0.0-dev | 2026-12-27T15:28:40Z | [前往下载](https://github.com/GUI-for-Cores/GUI.for.Clash/releases/tag/v2.0.0-dev) |
+| 12 | GUI.for.Singbox | v2.0.0-dev | 2026-12-27T15:47:52Z | [前往下载](https://github.com/GUI-for-Cores/GUI.for.SingBox/releases/tag/v2.0.0-dev) |
 | 13 | singbox for windows | v2.5.0 | 2026-12-11T15:31:21Z | [前往下载](https://github.com/xinggaoya/sing-box-windows/releases/tag/v2.5.0) |
 | 14 | Pandora-Box | v1.0.27 | 2026-12-19T04:32:46Z | [前往下载](https://github.com/snakem982/Pandora-Box/releases/tag/v1.0.27) |
 | 15 | V2rayN | 7.25.6 | 2026-10-11T05:59:58Z | [前往下载](https://github.com/2dust/v2rayN/releases/tag/7.25.6) |
-| 16 | Throne | 1.4.7 | 2026-12-17T04:05:17Z | [前往下载](https://github.com/throneproj/Throne/releases/tag/1.4.7) |
-| 17 | netch | 2.3.0 | 2026-12-29T05:03:58Z | [前往下载](https://github.com/netchx/netch/releases/tag/2.3.0) |
+| 16 | Throne | 1.5.0 | 2026-12-29T11:26:05Z | [前往下载](https://github.com/throneproj/Throne/releases/tag/1.5.0) |
+| 17 | netch | 2.3.1 | 2026-12-29T10:42:17Z | [前往下载](https://github.com/netchx/netch/releases/tag/2.3.1) |
 | 18 | Hiddify | v5.9.15 | 2026-11-19T07:44:59Z | [前往下载](https://github.com/hiddify/hiddify-app/releases/tag/v5.9.15) |
 | 19 | ClashMetaForAndroid | v2.11.39 | 2026-12-24T13:35:55Z | [前往下载](https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/v2.11.39) |
 | 20 | V2rayNG | 2.3.15 | 2026-11-01T06:59:32Z | [前往下载](https://github.com/2dust/v2rayNG/releases/tag/2.3.15) |
@@ -97,7 +97,7 @@
 | 36 | strisand | 1.7.1 | 2026-11-11T08:42:42Z | [前往下载](https://apps.apple.com/us/app/streisand/id6450534064?uo=4) |
 | 37 | Potatso | 3.6.1 | 2026-12-27T16:02:31Z | [前往下载](https://apps.apple.com/us/app/potatso/id1239860606?uo=4) |
 | 38 | kitsunebi | 2.3.6 | 2020-01-17T18:34:45Z | [前往下载](https://apps.apple.com/us/app/kitsunebi-proxy-utility/id1446584073?uo=4) |
-| 39 | oneclick | 2.5.0 | 2022-01-22T01:52:36Z | [前往下载](https://apps.apple.com/us/app/oneclick-safe-easy-fast/id1545555197?uo=4) |
+| 39 | oneclick | 3.0.0 | 2026-12-29T01:48:32Z | [前往下载](https://apps.apple.com/us/app/oneclick-safe-easy-fast/id1545555197?uo=4) |
 | 40 | Spectre | 2.0.7 | 2026-09-14T08:59:04Z | [前往下载](https://apps.apple.com/us/app/spectre-vpn/id1508712998?uo=4) |
 | 41 | vproxy | N/A | N/A | [前往下载](https://vx.5vnetwork.com/zh) |
 | 42 | V2Box | 10.2.1 | 2026-11-30T20:10:57Z | [前往下载](https://apps.apple.com/us/app/v2box-v2ray-client/id6446814690?uo=4) |
