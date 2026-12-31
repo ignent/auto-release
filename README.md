@@ -12,19 +12,19 @@
 | 3 | 阅读 | 3.25 | 2024-08-16T04:49:21Z | [legado_app_3.25.apk](https://github.com/gedoor/legado/releases/download/3.25/legado_app_3.25.apk) |
 | 4 | StreamMusic | v1.3.9 | 2025-07-11T03:41:37Z | [musiver_1.3.9_arm64-v8a.apk](https://github.com/gitbobobo/StreamMusic/releases/download/v1.3.9/musiver_1.3.9_arm64-v8a.apk) |
 | 5 | LocalSend | v1.19.1 | 2026-12-12T13:22:09Z | [LocalSend-1.19.1-android-arm64v8.apk](https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-arm64v8.apk) |
-| 6 | PiliPlus | 2.2.2-pre2 | 2026-12-27T13:25:45Z | [PiliPlus_android_2.2.2-20f6f0228+5726_arm64-v8a.apk](https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre2/PiliPlus_android_2.2.2-20f6f0228%2B5726_arm64-v8a.apk) |
+| 6 | PiliPlus | 2.2.2-pre3 | 2026-12-30T06:08:53Z | [PiliPlus_android_2.2.2-948adfe5b+5765_arm64-v8a.apk](https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre3/PiliPlus_android_2.2.2-948adfe5b%2B5765_arm64-v8a.apk) |
 | 7 | ServerBox | v1.0.2304 | 2026-12-28T16:38:43Z | [ServerBox_v1.0.2304_arm64.apk](https://github.com/lollipopkit/ServerBox/releases/download/v1.0.2304/ServerBox_v1.0.2304_arm64.apk) |
 | 8 | Salt Player | 13.1.0 | 2026-12-24T14:23:11Z | [13.1.0-2026122401-official-arm64-v8a.apk](https://github.com/Moriafly/SaltPlayerSource/releases/download/13.1.0/13.1.0-2026122401-official-arm64-v8a.apk) |
-| 9 | NewPipe | v0.29.3 | 2026-11-10T09:52:10Z | [NewPipe_v0.29.3.apk](https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.3/NewPipe_v0.29.3.apk) |
+| 9 | NewPipe | v0.29.4 | 2026-12-30T20:58:57Z | [NewPipe_v0.29.4.apk](https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.4/NewPipe_v0.29.4.apk) |
 | 10 | AntennaPod | 3.13.0 | 2026-11-25 | [de.danoeh.antennapod_3130095.apk](https://f-droid.org/repo/de.danoeh.antennapod_3130095.apk) |
 | 11 | ONLYOFFICE Documents | 10.0.5 | 2026-12-17T14:12:13+00:00 | [onlyoffice-documents.apk](https://download.onlyoffice.com/install/mobile/android/onlyoffice-documents.apk) |
 | 12 | InstallerX-Revived | 26.09 | 2026-09-30T05:04:25Z | [InstallerX-Revived-online-26.09.apk](https://github.com/wxxsfxyzm/InstallerX-Revived/releases/download/26.09/InstallerX-Revived-online-26.09.apk) |
 | 13 | Kazumi | 2.5.2 | 2026-12-28T12:51:57Z | [Kazumi_android_2.5.2.apk](https://github.com/Predidit/Kazumi/releases/download/2.5.2/Kazumi_android_2.5.2.apk) |
-| 14 | Droidspaces | v7.6.0 | 2026-12-16T09:11:54Z | [Droidspaces-universal-v7.6.0.apk](https://github.com/ravindu644/Droidspaces-OSS/releases/download/v7.6.0/Droidspaces-universal-v7.6.0.apk) |
+| 14 | Droidspaces | v8.0.0 | 2026-12-30T19:22:26Z | [Droidspaces-universal-v8.0.0.apk](https://github.com/ravindu644/Droidspaces-OSS/releases/download/v8.0.0/Droidspaces-universal-v8.0.0.apk) |
 | 15 | Thunderbird Mobile | K9MAIL_26_1 | 2026-12-14T16:41:16Z | [k9mail-26.1.apk](https://github.com/thunderbird/thunderbird-android/releases/download/K9MAIL_26_1/k9mail-26.1.apk) |
 | 16 | Via | via-release-cn | 2026-12-14T12:57:29+00:00 | [via-release-cn.apk](https://res.viayoo.com/v1/via-release-cn.apk) |
 | 17 | Droid-ify | v0.7.9 | 2026-12-26T06:19:24Z | [app-release.apk](https://github.com/Droid-ify/client/releases/download/v0.7.9/app-release.apk) |
-| 18 | MT管理器 | v2.26.13 | 2026-12-20 | [MT2.26.13-target28.apk](https://pan.mt2.cn/apk/26122081/target28) |
+| 18 | MT管理器 | v2.26.14 | 2026-12-30 | [MT2.26.14-target28.apk](https://pan.mt2.cn/apk/26123083/target28) |
 <!-- APK_TABLE_END -->
 
 ### 模块下载
@@ -103,5 +103,5 @@
 | 42 | V2Box | 10.2.1 | 2026-11-30T20:10:57Z | [前往下载](https://apps.apple.com/us/app/v2box-v2ray-client/id6446814690?uo=4) |
 | 43 | Passwall | 26.12.26-1 | 2026-12-26T08:29:30Z | [前往下载](https://github.com/Openwrt-Passwall/openwrt-passwall/releases/tag/26.12.26-1) |
 | 44 | OpenClash | v0.48.002 | 2026-10-12T03:40:07Z | [前往下载](https://github.com/vernesong/OpenClash/releases/tag/v0.48.002) |
-| 45 | homeproxy | fadaa67 | 2026-10-02T07:58:18Z | [前往下载](https://github.com/immortalwrt/homeproxy/commit/fadaa676104f59ff6ace480a780a258d846d0aec) |
+| 45 | homeproxy | fadaa67 | 2026-10-02T07:58:18Z | [前往下载](https://github.com/immortalwrt/homeproxy/releases/tag/fadaa67) |
 <!-- PROXY_CLIENT_TABLE_END -->
