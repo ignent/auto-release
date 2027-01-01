@@ -65,9 +65,9 @@
 | 4 | sparkle | 1.26.11 | 2026-11-30T16:56:48Z | [前往下载](https://github.com/xishang0128/sparkle/releases/tag/1.26.11) |
 | 5 | AnyPortal | v0.6.31+105 | 2025-10-17T13:09:40Z | [前往下载](https://github.com/AnyPortal/AnyPortal/releases/tag/v0.6.31%2B105) |
 | 6 | ClashX.Meta | v1.4.50 | 2026-12-25T06:35:08Z | [前往下载](https://github.com/MetaCubeX/ClashX.Meta/releases/tag/v1.4.50) |
-| 7 | FlClash | v0.9.7 | 2026-12-20T19:27:15Z | [前往下载](https://github.com/concord-net/FlClash/releases/tag/v0.9.7) |
+| 7 | FlClash | v0.9.7 | 2026-12-20T19:27:15Z | [前往下载](https://github.com/chen08209/FlClash/releases/tag/v0.9.7) |
 | 8 | Clash Mi | v1.0.35.3002 | 2026-12-23T04:18:18Z | [前往下载](https://github.com/KaringX/clashmi/releases/tag/v1.0.35.3002) |
-| 9 | FlyClash | v0.3.7 | 2026-11-23T09:09:13Z | [前往下载](https://github.com/Devi766/Diodos/releases/tag/v0.3.7) |
+| 9 | FlyClash | v0.3.7 | 2026-11-23T09:09:13Z | [前往下载](https://github.com/GtxFury/FlyClash/releases/tag/v0.3.7) |
 | 10 | clash-rs | v0.12.0 | 2026-12-11T22:24:22Z | [前往下载](https://github.com/Watfaq/clash-rs/releases/tag/v0.12.0) |
 | 11 | GUI.for.Clash | v2.0.0-dev | 2026-12-27T15:28:40Z | [前往下载](https://github.com/GUI-for-Cores/GUI.for.Clash/releases/tag/v2.0.0-dev) |
 | 12 | GUI.for.Singbox | v2.0.0-dev | 2026-12-27T15:47:52Z | [前往下载](https://github.com/GUI-for-Cores/GUI.for.SingBox/releases/tag/v2.0.0-dev) |
@@ -75,7 +75,7 @@
 | 14 | Pandora-Box | v1.0.27 | 2026-12-19T04:32:46Z | [前往下载](https://github.com/snakem982/Pandora-Box/releases/tag/v1.0.27) |
 | 15 | V2rayN | 7.25.6 | 2026-10-11T05:59:58Z | [前往下载](https://github.com/2dust/v2rayN/releases/tag/7.25.6) |
 | 16 | Throne | 1.5.0 | 2026-12-29T11:26:05Z | [前往下载](https://github.com/throneproj/Throne/releases/tag/1.5.0) |
-| 17 | netch | 2.3.1 | 2026-12-29T10:42:17Z | [前往下载](https://github.com/netchx/netch/releases/tag/2.3.1) |
+| 17 | netch | 2.3.1 | 2026-12-29T10:42:17Z | [前往下载](https://github.com/NetchX/Netch/releases/tag/2.3.1) |
 | 18 | Hiddify | v5.9.15 | 2026-11-19T07:44:59Z | [前往下载](https://github.com/hiddify/hiddify-app/releases/tag/v5.9.15) |
 | 19 | ClashMetaForAndroid | v2.11.39 | 2026-12-24T13:35:55Z | [前往下载](https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/v2.11.39) |
 | 20 | V2rayNG | 2.3.15 | 2026-11-01T06:59:32Z | [前往下载](https://github.com/2dust/v2rayNG/releases/tag/2.3.15) |
@@ -83,7 +83,7 @@
 | 22 | V2rayU | v5.4.2 | 2026-12-22T16:16:49Z | [前往下载](https://github.com/yanue/V2rayU/releases/tag/v5.4.2) |
 | 23 | Karing | v1.2.29.3212 | 2026-12-24T10:20:18Z | [前往下载](https://github.com/KaringX/karing/releases/tag/v1.2.29.3212) |
 | 24 | Clash for Windows | N/A | N/A | [前往下载](https://purehub.app/detail.php?id=2) |
-| 25 | Sing-box | N/A | 2026-12-28T15:12:55+00:00 | [前往下载](https://sing-box.sagernet.org/) |
+| 25 | Sing-box | N/A | 2026-12-31T11:12:31+00:00 | [前往下载](https://sing-box.sagernet.org/) |
 | 26 | v2raytun | N/A | N/A | [前往下载](https://v2raytun.com/) |
 | 27 | Surfboard | N/A | N/A | [前往下载](https://manual.getsurfboard.com) |
 | 28 | Surge | N/A | 2026-12-23T11:36:43+00:00 | [前往下载](https://nssurge.com) |
